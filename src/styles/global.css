@@ -4,20 +4,26 @@
    the dark theme only has to redefine them.
    ========================================================================== */
 
+/* Each colour is light-dark(<light>, <dark>). Which one applies follows
+   `color-scheme`: the system setting by default, or the theme switch in the
+   header, which sets data-theme="light" | "dark" on <html>. */
 :root {
-  --bg: #f7f3ec;
-  --surface: #fffdf9;
-  --surface-alt: #efe8dc;
-  --text: #2a2520;
-  --text-muted: #6b6258;
-  --border: #ddd3c4;
-  --accent: #2f5d50;          /* deep green */
-  --accent-strong: #1f4339;
-  --accent-contrast: #ffffff;
-  --gold: #a9802f;
-  --link: #2f5d50;
-  --link-visited: #5a4a7a;
-  --shadow: 0 1px 2px rgb(60 45 20 / 0.06), 0 4px 16px rgb(60 45 20 / 0.06);
+  color-scheme: light dark;
+
+  --bg: light-dark(#f7f3ec, #1a1816);
+  --surface: light-dark(#fffdf9, #23201d);
+  --surface-alt: light-dark(#efe8dc, #2d2925);
+  --text: light-dark(#2a2520, #ebe4d8);
+  --text-muted: light-dark(#6b6258, #a99f92);
+  --border: light-dark(#ddd3c4, #3e3832);
+  --accent: light-dark(#2f5d50, #7fb8a4);          /* deep green */
+  --accent-strong: light-dark(#1f4339, #a3d1c0);
+  --accent-contrast: light-dark(#ffffff, #10201b);
+  --gold: light-dark(#a9802f, #d4ac5c);
+  --link: light-dark(#2f5d50, #8cc6b1);
+  --link-visited: light-dark(#5a4a7a, #b6a3d9);
+  --shadow-color: light-dark(rgb(60 45 20 / 0.06), rgb(0 0 0 / 0.28));
+  --shadow: 0 1px 2px var(--shadow-color), 0 4px 16px var(--shadow-color);
 
   --font-body: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --font-heading: "Fraunces", Georgia, "Times New Roman", serif;
@@ -26,28 +32,10 @@
   --content-width: 64rem;
   --radius: 10px;
   --gutter: clamp(1rem, 4vw, 2rem);
-
-  color-scheme: light;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #1a1816;
-    --surface: #23201d;
-    --surface-alt: #2d2925;
-    --text: #ebe4d8;
-    --text-muted: #a99f92;
-    --border: #3e3832;
-    --accent: #7fb8a4;
-    --accent-strong: #a3d1c0;
-    --accent-contrast: #10201b;
-    --gold: #d4ac5c;
-    --link: #8cc6b1;
-    --link-visited: #b6a3d9;
-    --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 4px 16px rgb(0 0 0 / 0.25);
-    color-scheme: dark;
-  }
-}
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
 
 /* ---------- Base ---------- */
 
@@ -203,6 +191,29 @@ table.small th, table.small td { padding: 0.25rem 0.5rem; }
   letter-spacing: 0.08em;
   color: var(--text-muted);
 }
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  margin-left: 0.25rem;
+  padding: 0;
+  border: 1px solid rgb(255 255 255 / 0.35);
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+html:not(.js) .theme-toggle { display: none; } /* needs JavaScript */
+.theme-toggle:hover { background: rgb(255 255 255 / 0.14); }
+.theme-toggle:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.theme-toggle svg { width: 1.1rem; height: 1.1rem; }
+/* Show the icon of the theme you'd switch TO. */
+.theme-toggle .icon-sun { display: none; }
+.theme-dark .theme-toggle .icon-sun { display: block; }
+.theme-dark .theme-toggle .icon-moon { display: none; }
+
 .nav-menu a { display: block; color: var(--text); padding: 0.35rem 0.5rem; }
 .nav-menu a:visited { color: var(--text); }
 .nav-menu a:hover { background: var(--surface-alt); }

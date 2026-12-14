@@ -1,0 +1,57 @@
+<!--
+  Light/dark theme handling. Inlined in <head> so a saved choice is applied
+  before the page is painted (no flash of the wrong theme).
+
+  - With no saved choice the site follows the system setting (CSS handles that).
+  - The header button switches to the opposite of the current theme. If that
+    matches the system setting the saved choice is cleared, so the site goes
+    back to following the system; otherwise the choice is saved.
+-->
+<script is:inline>
+  (function () {
+    var root = document.documentElement;
+    var media = window.matchMedia("(prefers-color-scheme: dark)");
+    var KEY = "theme";
+
+    function load() {
+      try { return localStorage.getItem(KEY); } catch (e) { return null; }
+    }
+    function save(value) {
+      try {
+        if (value) localStorage.setItem(KEY, value);
+        else localStorage.removeItem(KEY);
+      } catch (e) { /* storage unavailable: choice lasts for this page only */ }
+    }
+    function systemTheme() { return media.matches ? "dark" : "light"; }
+
+    var saved = load();
+    if (saved !== "light" && saved !== "dark") saved = null;
+
+    function apply() {
+      var theme = saved || systemTheme();
+      if (saved) root.setAttribute("data-theme", saved);
+      else root.removeAttribute("data-theme");
+      root.classList.toggle("theme-dark", theme === "dark");
+
+      var button = document.querySelector("[data-theme-toggle]");
+      if (button) {
+        var label = theme === "dark" ? "Switch to light theme" : "Switch to dark theme";
+        button.setAttribute("aria-label", label);
+        button.setAttribute("title", label);
+      }
+    }
+
+    root.classList.add("js");
+    apply();
+    document.addEventListener("DOMContentLoaded", apply);
+    media.addEventListener("change", function () { if (!saved) apply(); });
+
+    document.addEventListener("click", function (event) {
+      if (!event.target.closest || !event.target.closest("[data-theme-toggle]")) return;
+      var next = (saved || systemTheme()) === "dark" ? "light" : "dark";
+      saved = next === systemTheme() ? null : next;
+      save(saved);
+      apply();
+    });
+  })();
+</script>
