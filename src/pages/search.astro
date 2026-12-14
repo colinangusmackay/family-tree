@@ -1,25 +1,82 @@
 ---
-// Work in progress: not linked from the menu yet. The script below is carried
-// over unchanged from the Jekyll site (searchPeople is unfinished).
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { url } from "../lib/site";
+import { FILTERS, FILTER_GROUPS } from "../scripts/search/filters";
+
+const groups = FILTER_GROUPS.map((group) => ({
+  group,
+  filters: FILTERS.filter((f) => f.group === group),
+}));
 ---
-<BaseLayout title="Search">
-<div class="center-panel" data-search-index={url("/gedcom-info/search-index.json")}>
+<BaseLayout title="Search" description="Search the family tree by name, date and place.">
   <h1>Search</h1>
-  <div class="search-instructions">
-    <p>Enter your search below:</p>
-    <input id="query" type="text" placeholder="Search..." required>
-    <button>Search</button>
-  </div>
+  <p class="search-intro">
+    Fill in as much or as little as you know. People matching everything are listed first; if nobody does,
+    you'll see the closest partial matches instead. Use <span class="inline-icon" aria-hidden="true">⇅</span>
+    next to a field to sort by it.
+  </p>
 
-  <div class="search-results">
-    <ul>
-      <!-- Search results will be populated here -->
-    </ul>
-  </div>
-</div>
+  <noscript><p class="search-error">The search needs JavaScript to be turned on.</p></noscript>
 
-<script src={url("/assets/scripts/search.js")} is:inline defer></script>
+  <form class="search-form" id="search-form" novalidate>
+    {groups.map(({ group, filters }) => (
+      <fieldset class="search-group">
+        <legend>{group}</legend>
+        {filters.map((f) => (
+          <div class="filter-row" data-filter={f.key}>
+            <label class="filter-label" for={`f-${f.inputs[0].name}`}>{f.label}</label>
+            <div class="filter-inputs">
+              {f.inputs.map((input, i) => (
+                <>
+                  {i > 0 && <span class="filter-sep" aria-hidden="true">{i === 1 ? "from" : "to"}</span>}
+                  <input
+                    id={`f-${input.name}`}
+                    name={input.name}
+                    type="text"
+                    class:list={["filter-input", `kind-${input.kind}`]}
+                    inputmode={input.kind === "year" ? "numeric" : undefined}
+                    maxlength={input.kind === "year" ? 4 : undefined}
+                    placeholder={input.placeholder}
+                    aria-label={i > 0 ? `${f.label}: ${input.label}` : undefined}
+                    aria-describedby={f.hint ? `hint-${f.key}` : undefined}
+                    autocomplete="off"
+                    spellcheck="false"
+                  />
+                </>
+              ))}
+            </div>
+            <div class="filter-actions">
+              <button type="button" class="icon-button sort-button" data-sort={f.key} data-sort-label={f.sortLabel} data-state="none">
+                <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path class="arrow-up" d="M8 20V5M4 9l4-4 4 4" />
+                  <path class="arrow-down" d="M16 4v15M12 15l4 4 4-4" />
+                </svg>
+              </button>
+              <button type="button" class="icon-button clear-button" data-clear={f.key} aria-label={`Clear ${f.sortLabel}`} title={`Clear ${f.sortLabel}`} disabled>
+                <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                  <path d="M6 6l12 12M18 6L6 18" />
+                </svg>
+              </button>
+            </div>
+            {f.hint && <p class="filter-hint" id={`hint-${f.key}`}>{f.hint}</p>}
+            <p class="filter-error" id={`error-${f.key}`} role="alert" hidden></p>
+          </div>
+        ))}
+      </fieldset>
+    ))}
+
+    <div class="search-buttons">
+      <button type="submit" class="button">Search</button>
+      <button type="reset" class="button button-quiet">Clear all</button>
+    </div>
+  </form>
+
+  <section class="search-results" aria-labelledby="results-heading">
+    <h2 id="results-heading" class="visually-hidden">Results</h2>
+    <p class="results-summary" aria-live="polite"></p>
+    <ol class="result-list"></ol>
+  </section>
+
+  <script>
+    import "../scripts/search/page";
+  </script>
 </BaseLayout>
-

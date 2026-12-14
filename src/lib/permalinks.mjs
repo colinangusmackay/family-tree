@@ -8,7 +8,9 @@
 import fs from "node:fs";
 import path from "node:path";
 
-export const projectRoot = path.resolve(path.dirname(new URL(import.meta.url).pathname), "../..");
+// npm scripts run from the project folder. (import.meta.url can't be used:
+// pages that import this file are bundled into dist/ before they run.)
+export const projectRoot = process.cwd();
 export const gedcomDir = path.join(projectRoot, "gedcom-info");
 export const postsDir = path.join(projectRoot, "src/content/posts");
 
