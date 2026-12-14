@@ -1,0 +1,67 @@
+---
+import { SITE_TITLE, url } from "../lib/site";
+
+const indexGroups = [
+  {
+    heading: "People",
+    links: [
+      ["/indexes/by-family-name", "By family name"],
+      ["/indexes/by-all-names", "By name variations"],
+      ["/indexes/by-date-of-birth", "By date of birth"],
+      ["/indexes/by-birth-location", "By birth location"],
+      ["/indexes/by-death-location", "By death location"],
+      ["/indexes/by-residence-location", "By residence location"],
+      ["/indexes/by-occupation", "By occupation"],
+    ],
+  },
+  {
+    heading: "Marriages",
+    links: [
+      ["/indexes/marriage-by-date", "By date"],
+      ["/indexes/marriage-by-name", "By family name"],
+    ],
+  },
+  {
+    heading: "Sources",
+    links: [["/indexes/by-source-title", "By title"]],
+  },
+];
+---
+<header class="site-header">
+  <div class="wrapper">
+    <a class="site-title" href={url("/")}>
+      <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="4.5" r="2.5" /><circle cx="5" cy="19" r="2.5" /><circle cx="19" cy="19" r="2.5" />
+        <path d="M12 7v5M5 16.5V12h14v4.5" />
+      </svg>
+      {SITE_TITLE}
+    </a>
+
+    <nav class="site-nav" aria-label="Main">
+      <details>
+        <summary>Indexes</summary>
+        <div class="nav-menu">
+          {indexGroups.map((group) => (
+            <>
+              <h3>{group.heading}</h3>
+              {group.links.map(([href, label]) => <a href={url(href)}>{label}</a>)}
+            </>
+          ))}
+        </div>
+      </details>
+      <a href={url("/source-data-sets")}>Source data</a>
+      <a href={url("/blog")}>Blog</a>
+    </nav>
+  </div>
+</header>
+
+<script>
+  // Close the Indexes menu when clicking elsewhere or pressing Escape.
+  const menu = document.querySelector<HTMLDetailsElement>(".site-nav details");
+  document.addEventListener("click", (e) => {
+    if (menu?.open && !menu.contains(e.target as Node)) menu.open = false;
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && menu?.open) menu.open = false;
+  });
+</script>

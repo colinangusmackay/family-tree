@@ -1,0 +1,39 @@
+---
+import { CONTACT_EMAIL, GITHUB_REPO, TIME_ZONE, url } from "../lib/site";
+
+const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
+const issueUrl = `${GITHUB_REPO}/issues/new?title=${encodeURIComponent(`Issue with ${pageUrl}`)}`;
+const mailUrl = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(`Family Tree - Issue with ${pageUrl}`)}`;
+
+const lastUpdated = new Intl.DateTimeFormat("en-GB", {
+  timeZone: TIME_ZONE,
+  dateStyle: "full",
+  timeStyle: "long",
+}).format(new Date());
+---
+<footer class="site-footer">
+  <div class="wrapper footer-cols">
+    <div>
+      <p>Report errors or new info:</p>
+      <ul>
+        <li>
+          <a href={issueUrl} title="Report an issue on GitHub">
+            Via GitHub <svg class="svg-icon"><use href={url("/assets/minima-social-icons.svg#github")}></use></svg>
+          </a>
+        </li>
+        <li><a href={mailUrl}>Via email <i class="fas fa-envelope-open-text"></i></a></li>
+      </ul>
+    </div>
+    <div>
+      <p>The site was last updated on:<br />{lastUpdated}</p>
+      <p>
+        <a href="https://dashboard.simpleanalytics.com/?utm_source=&utm_content=badge&affiliate=rukep" referrerpolicy="origin" target="_blank">
+          <picture>
+            <source srcset="https://simpleanalyticsbadges.com/?mode=auto" media="(prefers-color-scheme: dark)" />
+            <img src="https://simpleanalyticsbadges.com/?mode=light" loading="lazy" referrerpolicy="no-referrer" crossorigin="anonymous" alt="Simple Analytics" />
+          </picture>
+        </a>
+      </p>
+    </div>
+  </div>
+</footer>

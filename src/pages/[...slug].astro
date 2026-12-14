@@ -1,0 +1,56 @@
+---
+// Renders every generated GEDCOM page (people, sources, indexes) at the URL in
+// its `permalink:` front matter, and every blog post at
+// /:category/:year/:month/:day/:slug — the same URLs Jekyll produced.
+import { getCollection, render, type CollectionEntry } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PersonCharts from "../components/PersonCharts.astro";
+import { postUrl } from "../lib/permalinks.mjs";
+import { formatPostDate } from "../lib/site";
+
+type Props =
+  | { kind: "gedcom"; entry: CollectionEntry<"gedcom"> }
+  | { kind: "post"; entry: CollectionEntry<"posts"> };
+
+export async function getStaticPaths() {
+  const slug = (permalink: string) => permalink.replace(/^\/+/, "");
+
+  const gedcom = (await getCollection("gedcom")).map((entry) => ({
+    params: { slug: slug(String(entry.data.permalink)) },
+    props: { kind: "gedcom" as const, entry },
+  }));
+
+  const posts = (await getCollection("posts")).map((entry) => ({
+    params: { slug: slug(postUrl(entry.id, entry.data.category ?? "articles")) },
+    props: { kind: "post" as const, entry },
+  }));
+
+  return [...gedcom, ...posts];
+}
+
+const { kind, entry } = Astro.props as Props;
+const { Content, headings } = await render(entry);
+const title = kind === "post" ? entry.data.title : headings.find((h) => h.depth === 1)?.text;
+const tags: string[] = kind === "post" ? (entry.data.tags ?? []) : [];
+---
+<BaseLayout title={title}>
+  {kind === "post" ? (
+    <article class="post">
+      <header class="post-header">
+        <h1>{entry.data.title}</h1>
+        <p class="post-meta">
+          <time datetime={new Date(entry.data.date).toISOString()}>{formatPostDate(new Date(entry.data.date))}</time>
+        </p>
+        {tags.length > 0 && <p>{tags.map((t) => <span class="tag">{t}</span>)}</p>}
+      </header>
+      <div class="post-content"><Content /></div>
+    </article>
+  ) : (
+    <article class="post">
+      <div class="post-content"><Content /></div>
+      {entry.data.layout === "person" && entry.data.subject_key && (
+        <PersonCharts subjectKey={String(entry.data.subject_key)} />
+      )}
+    </article>
+  )}
+</BaseLayout>

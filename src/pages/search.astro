@@ -1,0 +1,25 @@
+---
+// Work in progress: not linked from the menu yet. The script below is carried
+// over unchanged from the Jekyll site (searchPeople is unfinished).
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { url } from "../lib/site";
+---
+<BaseLayout title="Search">
+<div class="center-panel" data-search-index={url("/gedcom-info/search-index.json")}>
+  <h1>Search</h1>
+  <div class="search-instructions">
+    <p>Enter your search below:</p>
+    <input id="query" type="text" placeholder="Search..." required>
+    <button>Search</button>
+  </div>
+
+  <div class="search-results">
+    <ul>
+      <!-- Search results will be populated here -->
+    </ul>
+  </div>
+</div>
+
+<script src={url("/assets/scripts/search.js")} is:inline defer></script>
+</BaseLayout>
+

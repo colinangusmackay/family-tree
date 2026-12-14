@@ -1,0 +1,24 @@
+---
+interface Props {
+  paid?: boolean;
+  url?: string;
+  title?: string;
+  description?: string;
+}
+
+const { paid = false, url, title, description } = Astro.props;
+---
+<p class="data-link">
+  {paid ? (
+    <span class="fa-stack" title="Paid data">
+      <i class="fas fa-circle fa-stack-2x" style="color: blue"></i>
+      <i class="fas fa-coins fa-stack-1x" style="color: gold"></i>
+    </span>
+  ) : (
+    <span class="fa-stack" title="Free data">
+      <i class="fas fa-coins fa-stack-1x" style="color: darkgoldenrod"></i>
+      <i class="fas fa-ban fa-stack-2x" style="color: red"></i>
+    </span>
+  )}
+  <span>{url && <a href={url}>{title}</a>} {description}</span>
+</p>
