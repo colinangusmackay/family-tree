@@ -48,8 +48,8 @@ function drawHierarchyChart(options) {
   const dataFile = options.dataFile;
   const peopleDir = options.peopleDir;
 
-  const zebraStripe = "#FFE", zebraStripeAlt = "#EFE";
-  const maleColour = "#77F", femaleColour = "#F9F", nonBinaryColour = "#9F9";
+  // Colours come from CSS (.hierarchy-chart in global.css) so the chart
+  // follows the page's light/dark theme.
   const treeWidth = 300;
   const columnWidth = 100;
   const columns = [
@@ -87,12 +87,12 @@ function drawHierarchyChart(options) {
     // text sit inside the viewBox with equal space left and right.
     const padding = nodeSize / 2;
     const svg = d3.create("svg")
+      .attr("class", "hierarchy-chart")
       .attr("viewBox", [-padding, -nodeSize * 3 / 2, width + (2 * padding), (nodes.length + 1) * nodeSize])
       .attr("font-family", "sans-serif")
       .attr("font-size", 10);
 
     svg.append("g")
-      .attr("stroke", "none")
       .selectAll("rect")
       .data(root.descendants())
       .join("rect")
@@ -100,12 +100,11 @@ function drawHierarchyChart(options) {
       .attr("y", (d, i) => (i * nodeSize) - (nodeSize / 2))
       .attr("height", nodeSize)
       .attr("width", width + (2 * padding))
-      .attr("fill", (d, i) => i % 2 == 0 ? zebraStripe : zebraStripeAlt)
+      .attr("class", (d, i) => i % 2 == 0 ? "stripe" : "stripe alt");
 
 
     const link = svg.append("g")
-      .attr("fill", "none")
-      .attr("stroke", "#999")
+      .attr("class", "chart-line")
       .selectAll("path")
       .data(root.links())
       .join("path")
@@ -124,11 +123,11 @@ function drawHierarchyChart(options) {
     node.append("circle")
       .attr("cx", d => d.depth * nodeSize)
       .attr("r", 2.5)
-      .attr("fill", d => d.data.Gender == "Male"
-        ? maleColour
+      .attr("class", d => "gender-dot " + (d.data.Gender == "Male"
+        ? "male"
         : d.data.Gender == "Female"
-          ? femaleColour
-          : nonBinaryColour);
+          ? "female"
+          : "other"));
 
     node.filter(d => shouldBeLink(d.data))
       .append("a")
@@ -162,7 +161,7 @@ function drawHierarchyChart(options) {
         .attr("dy", "0.32em")
         .attr("x", x)
         .attr("text-anchor", "end")
-        .attr("fill", d => d.children ? null : "#555")
+        .attr("class", d => d.children ? null : "muted")
         .data(root.copy().each(value).descendants())
         .text(d => value(d.data));
     }
@@ -204,9 +203,8 @@ function drawDescendantChart(dataDir, peopleDir) {
 // the first row of children. With more than one row, a trunk runs down the left
 // gutter to a bar above each further row. Lines never cross a box.
 function drawImmediateFamilyTree(dataDir, peopleDir) {
-  const maleColour = "#EEF", femaleColour = "#FEF", nonBinaryColour = "#EFE";
-  const maleColourDark = "#668", femaleColourDark = "#868", nonBinaryColourDark = "#686";
-  const lineColour = "#666";
+  // Colours come from CSS (.family-chart in global.css) so the chart follows
+  // the page's light/dark theme.
 
   const nodeWidth = 100;
   const nodeHeight = 75;
@@ -227,8 +225,8 @@ function drawImmediateFamilyTree(dataDir, peopleDir) {
     return Math.max(3, Math.min(5, fit));
   }
 
-  function gender(d, male, female, other) {
-    return d.Gender == "Male" ? male : d.Gender == "Female" ? female : other;
+  function gender(d) {
+    return d.Gender == "Male" ? "male" : d.Gender == "Female" ? "female" : "other";
   }
 
   function renderPerson(svg, person, x, y) {
@@ -240,16 +238,13 @@ function drawImmediateFamilyTree(dataDir, peopleDir) {
     node.append("rect")
       .attr("height", nodeHeight)
       .attr("width", nodeWidth)
-      .attr("stroke", d => gender(d, maleColourDark, femaleColourDark, nonBinaryColourDark))
-      .attr("stroke-width", isSelf ? 2.5 : 1)
-      .attr("opacity", isSelf ? 1 : 0.5)
-      .attr("fill", d => gender(d, maleColour, femaleColour, nonBinaryColour));
+      .attr("class", `person-box ${gender(person)}${isSelf ? " self" : ""}`)
+      .attr("stroke-width", isSelf ? 2.5 : 1);
 
     const nameParent = person.Name == "X"
       ? node
       : node.append("a").attr("href", peopleDir + person.Id);
     nameParent.append("text")
-      .attr("fill", "#000")
       .attr("x", nodeWidth / 2)
       .attr("y", nodeHeight / 20)
       .attr("text-anchor", "middle")
@@ -258,7 +253,6 @@ function drawImmediateFamilyTree(dataDir, peopleDir) {
       .call(wrap, nodeWidth);
 
     node.append("text")
-      .attr("fill", "#000")
       .attr("x", nodeWidth / 2)
       .attr("y", nodeHeight - (nodeHeight / 20))
       .attr("dy", "-1em")
@@ -266,7 +260,6 @@ function drawImmediateFamilyTree(dataDir, peopleDir) {
       .text(person.DateOfDeath);
 
     node.append("text")
-      .attr("fill", "#000")
       .attr("x", nodeWidth / 2)
       .attr("y", nodeHeight - (nodeHeight / 20))
       .attr("dy", "-2.1em")
@@ -283,8 +276,7 @@ function drawImmediateFamilyTree(dataDir, peopleDir) {
   function line(svg, points) {
     svg.append("path")
       .attr("d", "M" + points.map(p => p.join(",")).join(" L"))
-      .attr("stroke", lineColour)
-      .attr("fill", "none");
+      .attr("class", "chart-line");
   }
 
   // Horizontal sizes of a group. The boxes are centred in the chart; when the
@@ -319,7 +311,7 @@ function drawImmediateFamilyTree(dataDir, peopleDir) {
       .attr("text-anchor", "middle")
       .attr("font-size", 11)
       .attr("font-weight", "bold")
-      .attr("fill", "#444")
+      .attr("class", "group-title")
       .text(title);
 
     const coupleTop = y + titleHeight;
@@ -346,7 +338,7 @@ function drawImmediateFamilyTree(dataDir, peopleDir) {
           .attr("x", n ? dropX + 5 : dropX)
           .attr("y", noteY)
           .attr("font-size", 9)
-          .attr("fill", "#555")
+          .attr("class", "group-note")
           .attr("text-anchor", n ? "start" : "middle")
           .text(note);
         bottom = Math.max(bottom, noteY + 4);
@@ -478,6 +470,7 @@ function drawImmediateFamilyTree(dataDir, peopleDir) {
     // The SVG must be in the document while drawing so names can be measured
     // for wrapping (see wrap()).
     const svg = d3.create("svg")
+      .attr("class", "family-chart")
       .attr("font-family", "sans-serif")
       .attr("font-size", 10);
     container.appendChild(svg.node());

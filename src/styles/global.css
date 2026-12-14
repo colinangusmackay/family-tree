@@ -340,17 +340,53 @@ html:not(.js) .theme-toggle { display: none; } /* needs JavaScript */
 /* ---------- Person charts ---------- */
 
 .charts h2 { margin-top: 2rem; }
+/* The D3 charts (public/assets/scripts/data-driven-charts.js) only set classes;
+   all their colours are here so they follow the light/dark theme. Light values
+   are the charts' original colours. */
 .chart {
-  /* The D3 charts use fixed light colours, so keep them on a light panel. */
-  background: #fffdf9;
-  color: #2a2520;
+  --chart-line: light-dark(#777777, #8a8178);
+  --chart-stripe: light-dark(#ffffee, #2c2922);
+  --chart-stripe-alt: light-dark(#eeffee, #212a25);
+  --male-dot: light-dark(#7777ff, #9a9aff);
+  --female-dot: light-dark(#ff99ff, #ec90ec);
+  --other-dot: light-dark(#99ff99, #85d985);
+  --male-fill: light-dark(#eeeeff, #2e3256);
+  --male-stroke: light-dark(#666688, #9096d8);
+  --female-fill: light-dark(#ffeeff, #482a46);
+  --female-stroke: light-dark(#886688, #d090cc);
+  --other-fill: light-dark(#eeffee, #28452d);
+  --other-stroke: light-dark(#668866, #8fcf98);
+
+  background: var(--surface);
+  color: var(--text);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 1rem;
   overflow-x: auto;
 }
-.chart a { fill: #2f5d50; }
-.chart:empty::before { content: "Loading…"; color: #6b6258; }
+.chart:empty::before { content: "Loading…"; color: var(--text-muted); }
+
+.chart text { fill: var(--text); }
+.chart a text { fill: var(--link); }
+.chart a:hover text { text-decoration: underline; }
+.chart .chart-line { fill: none; stroke: var(--chart-line); }
+
+/* Ancestors / descendants */
+.hierarchy-chart .stripe { fill: var(--chart-stripe); }
+.hierarchy-chart .stripe.alt { fill: var(--chart-stripe-alt); }
+.hierarchy-chart text.muted { fill: var(--text-muted); }
+.gender-dot.male { fill: var(--male-dot); }
+.gender-dot.female { fill: var(--female-dot); }
+.gender-dot.other { fill: var(--other-dot); }
+
+/* Immediate family */
+.family-chart .group-title { fill: var(--text); }
+.family-chart .group-note { fill: var(--text-muted); }
+.person-box.male { fill: var(--male-fill); stroke: var(--male-stroke); }
+.person-box.female { fill: var(--female-fill); stroke: var(--female-stroke); }
+.person-box.other { fill: var(--other-fill); stroke: var(--other-stroke); }
+/* Everyone but the subject is faded, as before (only the box, not the text). */
+.person-box:not(.self) { fill-opacity: 0.5; stroke-opacity: 0.5; }
 
 /* ---------- Source data page ---------- */
 
