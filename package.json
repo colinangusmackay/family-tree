@@ -7,7 +7,8 @@
     "dev": "npm run sync-assets && astro dev",
     "build": "npm run sync-assets && astro build",
     "preview": "astro preview",
-    "check": "astro check"
+    "check": "astro check",
+    "clean": "node -e \"for (const d of ['dist','.astro','node_modules/.astro','public/gedcom-info']) require('fs').rmSync(d,{recursive:true,force:true})\""
   },
   "dependencies": {
     "@astrojs/markdown-satteri": "^0.5.0",

@@ -104,15 +104,35 @@ code { font-family: var(--font-mono); font-size: 0.9em; }
 
 /* ---------- Tables (timelines, footnotes, indexes) ---------- */
 
-table {
-  display: block;              /* lets wide tables scroll on narrow screens */
+/* Markdown tables are wrapped in .table-scroll (src/lib/table-layout.mjs) so a
+   table can fill the page width yet still scroll sideways on small screens. */
+.table-scroll {
   max-width: 100%;
   overflow-x: auto;
-  border-collapse: collapse;
-  font-size: 0.95rem;
+  margin: 0 0 1rem;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
+}
+.table-scroll > table { margin: 0; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+/* Generated tables: one column (grow-N) takes the spare width; the others
+   (dates, footnote numbers) stay on one line. */
+table.has-grow th,
+table.has-grow td { white-space: nowrap; }
+table.grow-1 :is(th, td):nth-child(1),
+table.grow-2 :is(th, td):nth-child(2),
+table.grow-3 :is(th, td):nth-child(3),
+table.grow-4 :is(th, td):nth-child(4),
+table.grow-5 :is(th, td):nth-child(5) {
+  width: 100%;
+  white-space: normal;
 }
 th, td { padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--border); vertical-align: top; text-align: left; }
 th { background: var(--surface-alt); font-weight: 600; white-space: nowrap; }
@@ -120,7 +140,8 @@ tr:last-child td { border-bottom: 0; }
 tbody tr:nth-child(even) td { background: color-mix(in srgb, var(--surface-alt) 45%, transparent); }
 table hr { margin: 0.5rem 0; }
 
-table.small { font-size: 0.8rem; }
+/* Raw HTML tables in posts aren't wrapped, so give them the frame directly. */
+table.small { font-size: 0.8rem; background: var(--surface); border: 1px solid var(--border); }
 table.small th, table.small td { padding: 0.25rem 0.5rem; }
 
 /* ---------- Header & navigation ---------- */

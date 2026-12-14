@@ -11,6 +11,7 @@ npm install
 npm run dev      # http://localhost:4321/family-tree/
 npm run build    # outputs to dist/
 npm run preview  # serve the built dist/ folder
+npm run clean    # delete build output and caches (needed after editing the Markdown plugins in src/lib/)
 ```
 
 ## Where things live
