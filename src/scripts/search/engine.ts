@@ -3,8 +3,8 @@
 
 export interface SearchDate {
   text: string; // short display form, e.g. "9 Feb 1861", "c. 1870"
-  lo: number; // earliest possible date, as yyyymmdd
-  hi: number; // latest possible date, as yyyymmdd
+  lo?: number; // earliest possible date, as yyyymmdd; missing = open-ended
+  hi?: number; // latest possible date, as yyyymmdd; missing = open-ended
   sort: number;
 }
 export interface Name {
@@ -47,12 +47,21 @@ export function loadPeople(): Promise<Person[]> {
 
 // ---------- Text ----------
 
-/** Lower case, accents removed, punctuation turned into spaces. */
+// Letters that don't decompose into a base letter plus an accent.
+const SPECIAL_LETTERS: Record<string, string> = { ø: "o", æ: "ae", œ: "oe", ß: "ss", þ: "th", ð: "d", đ: "d", ł: "l" };
+
+/**
+ * Lower case, accents removed, apostrophes dropped and other punctuation
+ * turned into spaces: "St. Mary's" -> "st marys". This follows how the
+ * generator builds placeParts in search-index.json.
+ */
 export function normalize(text: string): string {
   return text
-    .normalize("NFD")
-    .replace(/[̀-ͯ]/g, "")
     .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[øæœßþðđł]/g, (c) => SPECIAL_LETTERS[c])
+    .replace(/['\u2018\u2019`]/g, "")
     .replace(/[^a-z0-9]+/g, " ")
     .trim();
 }
@@ -134,11 +143,11 @@ export function parseDateQuery(text: string): DateRange | undefined {
   let m: RegExpMatchArray | null;
   if ((m = t.match(/^(?:before|bef\.?|<)\s*(.+)$/))) {
     const p = parsePoint(m[1]);
-    return p && { lo: 0, hi: p.hi };
+    return p && { lo: -Infinity, hi: p.hi };
   }
   if ((m = t.match(/^(?:after|aft\.?|>)\s*(.+)$/))) {
     const p = parsePoint(m[1]);
-    return p && { lo: p.lo, hi: 99999999 };
+    return p && { lo: p.lo, hi: Infinity };
   }
   if ((m = t.match(/^(?:about|abt\.?|circa|ca?\.?)\s*(\d{4})$/))) {
     const y = +m[1];
@@ -155,7 +164,16 @@ export function parseDateQuery(text: string): DateRange | undefined {
 }
 
 export const overlaps = (date: SearchDate | undefined, range: DateRange) =>
-  !!date && date.lo <= range.hi && date.hi >= range.lo;
+  !!date && (date.lo ?? -Infinity) <= range.hi && (date.hi ?? Infinity) >= range.lo;
+
+/** The "±N years" options next to each date field. */
+export const PROXIMITY_YEARS = [0, 1, 2, 3, 5, 10];
+
+/** Widen a range by a number of years at each end (yyyymmdd ± N0000). */
+export const widen = (range: DateRange, years: number): DateRange => ({
+  lo: range.lo - years * 10000,
+  hi: range.hi + years * 10000,
+});
 
 // ---------- Display helpers ----------
 

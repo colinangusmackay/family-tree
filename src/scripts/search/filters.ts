@@ -10,6 +10,8 @@ import {
   normalizeSurname,
   overlaps,
   parseDateQuery,
+  PROXIMITY_YEARS,
+  widen,
   type DateRange,
   type Name,
   type Person,
@@ -30,7 +32,10 @@ export interface FilterInput {
   name: string; // query string / form field name
   label: string;
   placeholder?: string;
-  kind: "text" | "date" | "year";
+  /** "proximity" is the "Exact / ±N years" drop-down that goes with a date. */
+  kind: "text" | "date" | "proximity";
+  /** Inputs with a lineLabel start a second line within the filter, e.g. Place's "When". */
+  lineLabel?: string;
 }
 
 export interface FilterDef {
@@ -46,8 +51,30 @@ export interface FilterDef {
   defaultSort(person: Person): SortValue;
 }
 
-const DATE_HINT = "e.g. 1870, 1870–1880, 1870s, Mar 1870, 2 Jan 1900, before 1900";
+/** Shown once on the page rather than under every date field. */
+export const DATE_FORMATS = "1870, 1870–1880, 1870s, Mar 1870, 2 Jan 1900, before 1900";
 const DATE_ERROR = "Couldn't understand that date. Try e.g. 1870, 1870–1880 or 2 Jan 1900.";
+
+export const PROXIMITY_OPTIONS = PROXIMITY_YEARS.map((n) => ({
+  value: n ? String(n) : "",
+  label: n ? `± ${n} year${n === 1 ? "" : "s"}` : "Exact",
+}));
+
+/** The date and "± years" inputs for a date filter whose date field is `name`. */
+const dateInputs = (name: string, label: string, lineLabel?: string): FilterInput[] => [
+  { name, label, placeholder: "e.g. 1870", kind: "date", lineLabel },
+  { name: `${name}Near`, label: `${label}: how close`, kind: "proximity" },
+];
+
+/** The range typed into date field `name`, widened by its "± years" setting. */
+function dateRange(values: Record<string, string>, name: string): DateRange | string | undefined {
+  const q = values[name]?.trim();
+  if (!q) return undefined;
+  const range = parseDateQuery(q);
+  if (!range) return DATE_ERROR;
+  const years = Number(values[`${name}Near`]) || 0;
+  return PROXIMITY_YEARS.includes(years) ? widen(range, years) : range;
+}
 
 // ---------- helpers ----------
 
@@ -101,23 +128,19 @@ function dateFilter(
     group,
     label,
     sortLabel: `${group.toLowerCase()} date`,
-    hint: DATE_HINT,
-    inputs: [{ name: key, label: `${group} date`, placeholder: "e.g. 1870 or 1870–1880", kind: "date" }],
+    inputs: dateInputs(key, `${group} date`),
     compile(values) {
-      const q = values[key]?.trim();
-      if (!q) return undefined;
-      const range = parseDateQuery(q);
-      if (!range) return DATE_ERROR;
+      const range = dateRange(values, key);
+      if (range === undefined || typeof range === "string") return range;
       return (person) => {
         const e = events(person).find((e) => overlaps(e.date, range));
         return e && { label: matchLabel, text: e.date!.text + (e.note ?? ""), sort: e.date!.sort };
       };
     },
-    defaultSort: (person) =>
-      events(person)
-        .map((e) => e.date?.sort)
-        .filter((s) => s !== undefined)
-        .sort()[0],
+    defaultSort: (person) => {
+      const sorts = events(person).flatMap((e) => (e.date ? [e.date.sort] : []));
+      return sorts.length ? Math.min(...sorts) : undefined;
+    },
   };
 }
 
@@ -170,34 +193,21 @@ function placedEvents(p: Person): PlacedEvent[] {
   return events;
 }
 
-const yearOf = (text: string | undefined) => {
-  const t = text?.trim();
-  if (!t) return undefined;
-  return /^\d{3,4}$/.test(t) ? +t : NaN;
-};
-
 const placeAnywhere: FilterDef = {
   key: "place",
   group: "Place",
   label: "Place",
   sortLabel: "place",
-  hint: "Where they were born, lived, married or died. Add years to narrow it to a period.",
+  hint: "Where they were born, lived, married or died. Add a date to narrow it to a period.",
   inputs: [
     { name: "place", label: "Place", placeholder: "e.g. Sutherland", kind: "text" },
-    { name: "placeFrom", label: "From year", placeholder: "from", kind: "year" },
-    { name: "placeTo", label: "To year", placeholder: "to", kind: "year" },
+    ...dateInputs("placeDate", "When", "When"),
   ],
   compile(values) {
     const q = values.place?.trim() ?? "";
-    const from = yearOf(values.placeFrom);
-    const to = yearOf(values.placeTo);
-    if (Number.isNaN(from) || Number.isNaN(to)) return "Years should be four digits, e.g. 1871.";
-    if (!q && from === undefined && to === undefined) return undefined;
-    const range: DateRange | undefined =
-      from === undefined && to === undefined
-        ? undefined
-        : { lo: from === undefined ? 0 : from * 10000 + 101, hi: to === undefined ? 99999999 : to * 10000 + 1231 };
-    if (range && range.lo > range.hi) return "The “from” year is after the “to” year.";
+    const range = dateRange(values, "placeDate");
+    if (typeof range === "string") return range;
+    if (!q && !range) return undefined;
 
     return (person) => {
       const found = placedEvents(person)

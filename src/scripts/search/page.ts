@@ -11,7 +11,7 @@ const list = document.querySelector<HTMLOListElement>(".result-list")!;
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 
 const inputNames = FILTERS.flatMap((f) => f.inputs.map((i) => i.name));
-const field = (name: string) => form.elements.namedItem(name) as HTMLInputElement;
+const field = (name: string) => form.elements.namedItem(name) as HTMLInputElement | HTMLSelectElement;
 
 // ---------- sorting state ----------
 
@@ -70,7 +70,8 @@ function compileFilters() {
   FILTERS.forEach((f, index) => {
     const row = form.querySelector<HTMLElement>(`[data-filter="${f.key}"]`)!;
     const error = row.querySelector<HTMLElement>(".filter-error")!;
-    const hasValue = f.inputs.some((i) => field(i.name).value.trim());
+    // The "± years" drop-downs only qualify a date, so don't count on their own.
+    const hasValue = f.inputs.some((i) => i.kind !== "proximity" && field(i.name).value.trim());
     row.querySelector<HTMLButtonElement>(".clear-button")!.disabled = !hasValue;
     row.classList.toggle("is-active", hasValue);
 
@@ -78,7 +79,7 @@ function compileFilters() {
     const message = typeof compiled === "string" ? compiled : "";
     error.textContent = message;
     error.hidden = !message;
-    for (const i of f.inputs) field(i.name).toggleAttribute("aria-invalid", !!message);
+    for (const i of f.inputs) if (i.kind !== "proximity") field(i.name).toggleAttribute("aria-invalid", !!message);
     if (typeof compiled === "function") active.push({ key: f.key, index, match: compiled });
   });
   return active;
@@ -222,6 +223,16 @@ async function main() {
     }
     clearTimeout(timer);
     run();
+  });
+
+  // Coming back with the Back button can show the page from the browser's
+  // cache, and some browsers (Safari) empty autocomplete="off" fields when
+  // they do. The address bar still has the search, so put it back.
+  window.addEventListener("pageshow", (e) => {
+    if (e.persisted) {
+      readUrl();
+      search(people);
+    }
   });
 
   search(people);

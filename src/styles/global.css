@@ -16,6 +16,7 @@
   --text: light-dark(#2a2520, #ebe4d8);
   --text-muted: light-dark(#6b6258, #a99f92);
   --border: light-dark(#ddd3c4, #3e3832);
+  --placeholder: light-dark(#a39a8e, #6a625a);     /* clearly fainter than --text-muted */
   --accent: light-dark(#2f5d50, #7fb8a4);          /* deep green */
   --accent-strong: light-dark(#1f4339, #a3d1c0);
   --accent-contrast: light-dark(#ffffff, #10201b);
@@ -455,7 +456,10 @@ html:not(.js) .quick-search { display: none; } /* needs JavaScript */
   color: inherit;
   transition: width 0.15s ease;
 }
-.quick-search input::placeholder { color: inherit; opacity: 0.75; }
+.quick-search input::placeholder {
+  color: light-dark(rgb(255 255 255 / 0.7), rgb(16 32 27 / 0.5));
+  opacity: 1;
+}
 .quick-search input:focus { outline: 2px solid var(--gold); outline-offset: 1px; width: 16rem; }
 .quick-search-icon {
   position: absolute;
@@ -557,7 +561,18 @@ html:not(.js) .quick-search { display: none; } /* needs JavaScript */
   background: var(--bg);
   color: var(--text);
 }
-.filter-input.kind-year { flex: 0 0 4.2rem; width: 4.2rem; text-align: center; }
+.filter-input::placeholder { color: var(--placeholder); opacity: 1; }
+.filter-select {
+  font: inherit;
+  font-size: 0.9rem;
+  flex: none;
+  padding: 0.35rem 0.4rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--text);
+}
+.filter-select:focus { outline: 2px solid var(--accent); outline-offset: 0; border-color: var(--accent); }
 .filter-input:focus { outline: 2px solid var(--accent); outline-offset: 0; border-color: var(--accent); }
 .filter-input[aria-invalid] { border-color: #c0392b; }
 .filter-row.is-active .filter-input:not(:placeholder-shown) { background: var(--surface); border-color: var(--accent); }
