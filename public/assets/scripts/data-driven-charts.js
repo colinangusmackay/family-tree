@@ -82,20 +82,24 @@ function drawHierarchyChart(options) {
     const root = (function () { let i = 0; return d3.hierarchy(data, options.nextLevel).eachBefore(d => d.index = i++); })();
     const nodeSize = 17;
     const nodes = root.descendants();
+    // Content spans x = 0 (the root's circle) to x = width (the right-aligned
+    // last column). Pad both sides by half a row so the zebra stripes and the
+    // text sit inside the viewBox with equal space left and right.
+    const padding = nodeSize / 2;
     const svg = d3.create("svg")
-      .attr("viewBox", [-nodeSize / 2, -nodeSize * 3 / 2, width, (nodes.length + 1) * nodeSize])
+      .attr("viewBox", [-padding, -nodeSize * 3 / 2, width + (2 * padding), (nodes.length + 1) * nodeSize])
       .attr("font-family", "sans-serif")
-      .attr("font-size", 10)
-      .style("overflow", "visible");
+      .attr("font-size", 10);
 
     svg.append("g")
       .attr("stroke", "none")
       .selectAll("rect")
       .data(root.descendants())
       .join("rect")
+      .attr("x", -padding)
       .attr("y", (d, i) => (i * nodeSize) - (nodeSize / 2))
       .attr("height", nodeSize)
-      .attr("width", width)
+      .attr("width", width + (2 * padding))
       .attr("fill", (d, i) => i % 2 == 0 ? zebraStripe : zebraStripeAlt)
 
 
