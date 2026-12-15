@@ -1,0 +1,31 @@
+---
+import BaseLayout from "./BaseLayout.astro";
+import { url } from "../lib/site";
+
+const startingPoints = [
+  ["/indexes/by-family-name", "People by family name", "Grouped by birth name."],
+  ["/indexes/by-all-names", "All name variations", "Nicknames and alternative names, grouped by family name."],
+  ["/indexes/by-date-of-birth", "People by date of birth", "Everyone in chronological order."],
+  ["/indexes/by-birth-location", "Birth places", "Where people were born."],
+  ["/indexes/by-death-location", "Death places", "Where people died."],
+  ["/indexes/by-residence-location", "Residences", "Where people lived over time."],
+  ["/indexes/marriage-by-date", "Marriages by date", "Every marriage, in order."],
+  ["/indexes/marriage-by-name", "Marriages by family name", "Grouped by birth name."],
+  ["/indexes/by-source-title", "Sources", "Census records, registers, and more."],
+];
+---
+<BaseLayout>
+  <section class="hero">
+    <h1>Colin Mackay's Family Tree</h1>
+    <p>A catalogue of my family history: the people, the places they lived, and the records that tell their stories.</p>
+  </section>
+
+  <h2>Start exploring</h2>
+  <ul class="card-grid">
+    {startingPoints.map(([href, label, blurb]) => (
+      <li><a href={url(href)}><strong>{label}</strong><span>{blurb}</span></a></li>
+    ))}
+  </ul>
+
+  <slot />
+</BaseLayout>

@@ -1,0 +1,21 @@
+{
+  "name": "family-tree",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync-assets": "node scripts/sync-gedcom-assets.mjs",
+    "dev": "npm run sync-assets && astro dev",
+    "build": "npm run sync-assets && astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "clean": "node -e \"for (const d of ['dist','.astro','node_modules/.astro','public/gedcom-info']) require('fs').rmSync(d,{recursive:true,force:true})\""
+  },
+  "dependencies": {
+    "@astrojs/markdown-satteri": "^0.5.0",
+    "astro": "^7.5.1"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "typescript": "^6.0.3"
+  }
+}

@@ -1,0 +1,34 @@
+---
+// D3 charts for a person page. The chart script and its JSON data are static
+// files: public/assets/scripts and gedcom-info/data/<subject_key>/.
+import { url } from "../lib/site";
+
+interface Props {
+  subjectKey: string;
+}
+
+const { subjectKey } = Astro.props;
+const dataDir = url(`/gedcom-info/data/${subjectKey}/`);
+const peopleDir = url("/people/");
+---
+<section class="charts" data-data-dir={dataDir} data-people-dir={peopleDir}>
+  <hr />
+  <h2>Immediate family tree</h2>
+  <div class="chart" id="immediateFamilyTree"></div>
+  <h2>Ancestors</h2>
+  <div class="chart" id="ancestors"></div>
+  <h2>Descendants</h2>
+  <div class="chart" id="descendants"></div>
+</section>
+
+<script src={url(import.meta.env.PROD ? "/assets/scripts/d3.v5.min.js" : "/assets/scripts/d3.v5.js")} is:inline defer></script>
+<script src={url("/assets/scripts/data-driven-charts.js")} is:inline defer></script>
+<script is:inline>
+  document.addEventListener("DOMContentLoaded", () => {
+    const section = document.querySelector(".charts");
+    const { dataDir, peopleDir } = section.dataset;
+    drawAncestorChart(dataDir, peopleDir);
+    drawDescendantChart(dataDir, peopleDir);
+    drawImmediateFamilyTree(dataDir, peopleDir);
+  });
+</script>

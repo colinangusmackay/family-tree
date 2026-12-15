@@ -1,0 +1,11 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { url } from "../lib/site";
+---
+<BaseLayout title="Page not found">
+  <div class="center-panel">
+    <h1>404</h1>
+    <p><strong>Page not found.</strong></p>
+    <p>The requested page could not be found. Try the <a href={url("/")}>home page</a> or one of the indexes in the menu above.</p>
+  </div>
+</BaseLayout>

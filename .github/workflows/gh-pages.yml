@@ -1,10 +1,10 @@
-# Sample workflow for building and deploying a Jekyll site to GitHub Pages
+# Builds the Astro site and deploys it to GitHub Pages
 name: Deploy Family Tree to GitHub Pages
 
 on:
   # Runs on pushes targeting the default branch
   push:
-    branches: 
+    branches:
       - "main"
 
   # Allows you to run this workflow manually from the Actions tab
@@ -27,39 +27,30 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Set Time Zone to Europe/London
-        shell: bash
-        run: sudo timedatectl set-timezone "Europe/London"
-
       - name: Checkout
-        uses: actions/checkout@v6
-        with:
-          fetch-depth: 0
+        uses: actions/checkout@v7
 
-      - name: Setup Ruby
-        uses: ruby/setup-ruby@v1
+      - name: Setup Node
+        uses: actions/setup-node@v7
         with:
-          ruby-version: '3.1' # Not needed with a .ruby-version file
-          bundler-cache: true # runs 'bundle install' and caches installed gems automatically
-          cache-version: 0 # Increment this number if you need to re-download cached gems
+          node-version-file: ".nvmrc"
+          cache: npm
 
-      - name: "Fix UTF8 BOM issue"
-        shell: pwsh
-        run: ./script/Fix-BOM.ps1
+      - name: Install dependencies
+        run: npm ci
 
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v6
 
-      - name: Build with Jekyll
-        # Outputs to the './_site' directory by default
-        run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
-        env:
-          JEKYLL_ENV: production
+      - name: Build with Astro
+        # Outputs to the './dist' directory. The base path (/family-tree) is set in astro.config.mjs.
+        run: npm run build
 
       - name: Upload artifact
-        # Automatically uploads an artifact from the './_site' directory by default
-        uses: actions/upload-pages-artifact@v4
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: ./dist
 
   # Deployment job
   deploy:

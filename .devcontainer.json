@@ -1,22 +1,11 @@
 {
 	"name": "Family Tree Web Site",
-	"image": "mcr.microsoft.com/devcontainers/jekyll:1-bullseye",
-	"customizations": {
-		"vscode": {
-			"extensions": [
-				"ms-vscode.powershell"
-			]
-		}
-	},
+	"image": "mcr.microsoft.com/devcontainers/javascript-node:24",
+	"forwardPorts": [4321],
 	"portsAttributes": {
-		"4004": {
-			"label": "scd-jekyll-server"
+		"4321": {
+			"label": "astro-dev-server"
 		}
 	},
-	"features": {
-		"ghcr.io/devcontainers/features/powershell:1": {
-			"version": "latest"
-		}
-	},
-	"postCreateCommand": "bash script/devcontainer-bootstrap.sh"
+	"postCreateCommand": "npm ci"
 }

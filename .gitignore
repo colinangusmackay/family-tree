@@ -1,5 +1,9 @@
-_site
-.sass-cache
-.jekyll-metadata
+# Astro / Node
+node_modules/
+dist/
+.astro/
+
+# Copied from gedcom-info/ at build time by scripts/sync-gedcom-assets.mjs
+public/gedcom-info/
 
 .DS_Store
