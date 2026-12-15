@@ -52,7 +52,10 @@ async function showOnThisDay() {
     );
     const div = document.createElement("div");
     div.innerHTML = html;
-    div.hidden = index !== 0;
+    // All entries stay in the layout (stacked on top of each other, see
+    // global.css) so the banner keeps the height of the longest one.
+    div.className = "on-this-day-entry";
+    if (index !== 0) div.inert = true;
     content.append(div);
     return div;
   });
@@ -61,9 +64,9 @@ async function showOnThisDay() {
   if (items.length > 1) {
     let current = 0;
     setInterval(() => {
-      items[current].hidden = true;
+      items[current].inert = true;
       current = (current + 1) % items.length;
-      items[current].hidden = false;
+      items[current].inert = false;
     }, 6000);
   }
 }

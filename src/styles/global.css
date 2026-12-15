@@ -264,7 +264,15 @@ html:not(.js) .theme-toggle { display: none; } /* needs JavaScript */
   color: var(--gold);
   white-space: nowrap;
 }
-.on-this-day-content { min-height: 3.2em; }
+/* Every entry sits in the same grid cell, so the card is always as tall as
+   the longest one and doesn't change size as they rotate. The ones not on
+   show are inert (no clicks, hidden from screen readers) and invisible. */
+.on-this-day-content { display: grid; flex: 1; min-width: 0; min-height: 3.2em; }
+.on-this-day-entry { grid-area: 1 / 1; transition: opacity 0.4s ease, visibility 0.4s; }
+.on-this-day-entry[inert] { opacity: 0; visibility: hidden; }
+@media (prefers-reduced-motion: reduce) {
+  .on-this-day-entry { transition: none; }
+}
 @media (max-width: 600px) {
   .on-this-day-card { flex-direction: column; gap: 0.25rem; }
 }
