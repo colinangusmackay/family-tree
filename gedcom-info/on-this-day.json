@@ -510,6 +510,10 @@
           "Day": 8,
           "Events": [
             {
+              "Date": "1869-02-08",
+              "Description": "[James Sloan](/family-tree/people/i11788031) was born on 8th of February 1869 to [James Sloan](/family-tree/people/i16524688) and [Margaret Kirkland](/family-tree/people/i48501002) at North Hutchison, New Kilpatric, Dumbartonshire, Scotland."
+            },
+            {
               "Date": "1936-02-08",
               "Description": "[Derry Roberts](/family-tree/people/i38836920) was born on 8th of February 1936 to [Malcolm DeWitt Roberts](/family-tree/people/i21721539) and [Mary Elizabeth Wilson](/family-tree/people/i99819804) in Ilion, New York, United States of America."
             },
@@ -546,7 +550,12 @@
         },
         {
           "Day": 10,
-          "Events": []
+          "Events": [
+            {
+              "Date": "1876-02-10",
+              "Description": "[Mary Bowie Sloan](/family-tree/people/i59122260) was born on 10th of February 1876 at 16:00 to [James Sloan](/family-tree/people/i16524688) and [Margaret Kirkland](/family-tree/people/i48501002) at 209 Main Street, Maryhill, Glasgow, Scotland."
+            }
+          ]
         },
         {
           "Day": 11,
@@ -1063,6 +1072,10 @@
             {
               "Date": "1920-03-28",
               "Description": "[Kenneth Mackay](/family-tree/people/i52754046) was born on 28th of March 1920 at 09:00 to [Thomas Mackay](/family-tree/people/i5045152) and [Lucy Mackay](/family-tree/people/i16587624) in Embo, Sutherland, Scotland."
+            },
+            {
+              "Date": "1964-03-28",
+              "Description": "[Mary Bowie Sloan](/family-tree/people/i59122260) died on 28th of March 1964 at 04:00 at Belvidere Hospital, London Road, Glasgow, Scotland."
             },
             {
               "Date": "1847-03-28",
@@ -1863,6 +1876,10 @@
           "Day": 9,
           "Events": [
             {
+              "Date": "1975-06-09",
+              "Description": "[James Hanton](/family-tree/people/i30630538) died on 9th of June 1975 at 17:55 at 23 Brabloch Crescent, Paisley, Scotland."
+            },
+            {
               "Date": "1963-06-09",
               "Description": "[John Blue Watson](/family-tree/people/i31857508) died on 9th of June 1963 at 09:15 at 129 Blackstoun Oval, Paisley, Scotland."
             }
@@ -2274,7 +2291,12 @@
         },
         {
           "Day": 20,
-          "Events": []
+          "Events": [
+            {
+              "Date": "1906-07-20",
+              "Description": "[James Hanton](/family-tree/people/i30630538) was born on 20th of July 1906 to [James Hanton](/family-tree/people/i71830064) and [Janet McKechnie](/family-tree/people/i47324688) in Glasgow, Scotland."
+            }
+          ]
         },
         {
           "Day": 21,
@@ -3796,12 +3818,20 @@
           "Day": 24,
           "Events": [
             {
+              "Date": "1849-11-24",
+              "Description": "[James Sloan](/family-tree/people/i16524688) got married to [Margaret Kirkland](/family-tree/people/i48501002) on 24th of November 1849."
+            },
+            {
               "Date": "1820-11-24",
               "Description": "[Isabella Mackay](/family-tree/people/i26104572) got married to [Kenneth Fraser](/family-tree/people/i61428726) on 24th of November 1820 in Embo, Sutherland, Scotland."
             },
             {
               "Date": "1874-11-24",
               "Description": "[Janet Buchanan](/family-tree/people/i48339564) got married to [John Dalrymple](/family-tree/people/i90699645) on 24th of November 1874 in Kinghorn, Fife, Scotland."
+            },
+            {
+              "Date": "1849-11-24",
+              "Description": "[Margaret Kirkland](/family-tree/people/i48501002) got married to [James Sloan](/family-tree/people/i16524688) on 24th of November 1849."
             },
             {
               "Date": "1820-11-24",

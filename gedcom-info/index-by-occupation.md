@@ -34,7 +34,7 @@ permalink: /indexes/by-occupation
 
 ## Apprentice Moulder
 
-* **[Hanton, James](people/@30630538@-james-hanton-b1907-d1975.md)** (about 1907 - 1975).
+* **[Hanton, James](people/@30630538@-james-hanton-b1906-7-20-d1975-6-9.md)** (20/Jul/1906 - 9/Jun/1975).
 
 ## Army
 
@@ -149,7 +149,7 @@ There were 4 people who worked as a Business Owner of some sort.
 
 ## Car Gear-box Inspector
 
-* **[Hanton, James](people/@30630538@-james-hanton-b1907-d1975.md)** (about 1907 - 1975).
+* **[Hanton, James](people/@30630538@-james-hanton-b1906-7-20-d1975-6-9.md)** (20/Jul/1906 - 9/Jun/1975).
 
 ## Carpenter
 
@@ -351,7 +351,7 @@ There were 29 people who worked as a Domestic Servant of some sort.
 * **[O'Donnell, Hannah](people/@64641527@-hannah-o'donnell-b1857-d1921.md)** (about 1857 - before 1921).
 * **[Paterson, Isabella](people/@24882788@-isabella-paterson-b1850-d1923-2-27.md)** (1850 - 27/Feb/1923).
 * **[Ross, Williamina](people/@86024374@-williamina-ross-b1883-8-22-d.md)** (22/Aug/1883 - ).
-* **[Sloan, Mary Bowie](people/@59122260@-mary-bowie-sloan-b1879-2-d.md)** (about Feb/1879 - ).
+* **[Sloan, Mary Bowie](people/@59122260@-mary-bowie-sloan-b1876-2-10-d1964-3-28.md)** (10/Feb/1876 - 28/Mar/1964).
 
 #### Coachman (Domestic Servant)
 
@@ -412,9 +412,9 @@ There were 13 people who worked as a Driver of some sort.
 #### Carter
 
 * **[Crawford, Thomas Sharp](people/@2569089@-thomas-sharp-crawford-b1897-8-3-d1968-3-5.md)** (3/Aug/1897 - 5/Mar/1968).
-* **[Gilchrist, Alexander](people/@61092708@-alexander-gilchrist-b1877-9-30-d.md)** (30/Sep/1877 - ), mentioned 4 times.
+* **[Gilchrist, Alexander](people/@61092708@-alexander-gilchrist-b1877-9-30-d.md)** (30/Sep/1877 - ), mentioned 5 times.
 * **[McTurk, Alexander](people/@39936423@-alexander-mcturk-b1854-d.md)** (about 1854 - ).
-* **[Sloan, James](people/@16524688@-james-sloan-b-d1901.md)** ( - before 1901).
+* **[Sloan, James](people/@16524688@-james-sloan-b1826-d1901.md)** (about 1826 - before 1901).
 
 #### Coachman (Domestic Servant)
 
@@ -525,7 +525,7 @@ There were 2 people who worked as a Farm Labourer.
 
 ## Farm Worker
 
-There were 14 people who worked as a Farm Worker of some sort.
+There were 15 people who worked as a Farm Worker of some sort.
 
 #### Dairy Maid
 
@@ -541,6 +541,7 @@ There were 14 people who worked as a Farm Worker of some sort.
 * **[McAughtrie, Isabella](people/@88003126@-isabella-mcaughtrie-b-d.md)**.
 * **[McAughtrie, Mary Houston](people/@54273056@-mary-houston-mcaughtrie-b1918-d.md)** (about 1918 - ).
 * **[McIver, Roderick](people/@91038040@-roderick-mciver-b1821-d1878-10-11.md)** (about 1821 - 11/Oct/1878).
+* **[Sloan, James](people/@16524688@-james-sloan-b1826-d1901.md)** (about 1826 - before 1901).
 * **[Steel, Janet](people/@22623536@-janet-steel-b1840-d.md)** (about 1840 - ).
 
 #### Ploughman
@@ -551,15 +552,17 @@ There were 14 people who worked as a Farm Worker of some sort.
 * **[McIver, Roderick](people/@91038040@-roderick-mciver-b1821-d1878-10-11.md)** (about 1821 - 11/Oct/1878).
 * **[McTurk, Alexander](people/@39936423@-alexander-mcturk-b1854-d.md)** (about 1854 - ).
 * **[Ramsay, John](people/@63088441@-john-ramsay-b1852-1-13-d.md)** (13/Jan/1852 - ).
+* **[Sloan, James](people/@16524688@-james-sloan-b1826-d1901.md)** (about 1826 - before 1901), mentioned 3 times.
 
 ## Farmer
 
-There were 9 people who worked as a Farmer.
+There were 10 people who worked as a Farmer.
 
 * **[Gillie, William](people/@42722433@-william-gillie-b1878-d.md)** (about 1878 - ).
 * **[Howie, Peter](people/@40872746@-peter-howie-b1803-5-d1876-3-5.md)** (May/1803 - 5/Mar/1876).
 * **[Howie, Peter](people/@82820064@-peter-howie-b1838-d.md)** (about 1838 - ).
-* **[McKay, John](people/@25989156@-john-mckay-b-d1855.md)** ( - before 1855).
+* **[Kirkland, Matthew](people/@49284576@-matthew-kirkland-b-d.md)**.
+* **[McKay, John](people/@25989156@-john-mckay-b-d1851.md)** ( - before 1851).
 * **[O'Malley, John](people/@50797152@-john-o'malley-b-d1889.md)** ( - before 1889).
 * **[Ross, Donald](people/@4496220@-donald-ross-b1872-8-30-d.md)** (30/Aug/1872 - ).
 * **[Sunderland, Thomas](people/@33156539@-thomas-sunderland-b1864-d.md)** (about 1864 - ).
@@ -613,7 +616,7 @@ There were 79 people who worked as a Fish Worker of some sort.
 * **[Cumming, Adam](people/@55409960@-adam-cumming-b1841-7-2-d1926-1-18.md)** (2/Jul/1841 - 18/Jan/1926), mentioned 3 times.
 * **[Cumming, Alexander](people/@7028096@-alexander-cumming-b1831-d1884-5-7.md)** (about 1831 - 7/May/1884), mentioned 4 times.
 * **[Cumming, Donald](people/@45726416@-donald-cumming-b1806-d1875-10-2.md)** (about 1806 - 2/Oct/1875), mentioned 4 times.
-* **[Cumming, Donald J](people/@20465544@-donald-j-cumming-b1861-3-22-d1940-2-28.md)** (22/Mar/1861 - 28/Feb/1940), mentioned 12 times.
+* **[Cumming, Donald J](people/@20465544@-donald-j-cumming-b1861-3-22-d1940-2-28.md)** (22/Mar/1861 - 28/Feb/1940), mentioned 13 times.
 * **[Cumming, James](people/@66384942@-james-cumming-b1834~1841-d1923-1-11.md)** (bet' 1834 and 1841 - 11/Jan/1923), mentioned 7 times.
 * **[Cumming, John](people/@87723702@-john-cumming-b1873-d.md)** (about 1873 - ).
 * **[Cumming, Kenneth](people/@14447152@-kenneth-cumming-b1867-d.md)** (about 1867 - ).
@@ -715,7 +718,7 @@ There were 64 people who worked as a Fisher of some sort.
 * **[Cumming, Adam](people/@55409960@-adam-cumming-b1841-7-2-d1926-1-18.md)** (2/Jul/1841 - 18/Jan/1926), mentioned 3 times.
 * **[Cumming, Alexander](people/@7028096@-alexander-cumming-b1831-d1884-5-7.md)** (about 1831 - 7/May/1884), mentioned 4 times.
 * **[Cumming, Donald](people/@45726416@-donald-cumming-b1806-d1875-10-2.md)** (about 1806 - 2/Oct/1875), mentioned 4 times.
-* **[Cumming, Donald J](people/@20465544@-donald-j-cumming-b1861-3-22-d1940-2-28.md)** (22/Mar/1861 - 28/Feb/1940), mentioned 12 times.
+* **[Cumming, Donald J](people/@20465544@-donald-j-cumming-b1861-3-22-d1940-2-28.md)** (22/Mar/1861 - 28/Feb/1940), mentioned 13 times.
 * **[Cumming, James](people/@66384942@-james-cumming-b1834~1841-d1923-1-11.md)** (bet' 1834 and 1841 - 11/Jan/1923), mentioned 7 times.
 * **[Cumming, John](people/@87723702@-john-cumming-b1873-d.md)** (about 1873 - ).
 * **[Cumming, Kenneth](people/@14447152@-kenneth-cumming-b1867-d.md)** (about 1867 - ).
@@ -929,7 +932,7 @@ There were 7 people who worked as a Health Care Professional of some sort.
 
 ## Ironmoulder (Journeyman)
 
-* **[Hanton, James](people/@30630538@-james-hanton-b1907-d1975.md)** (about 1907 - 1975).
+* **[Hanton, James](people/@30630538@-james-hanton-b1906-7-20-d1975-6-9.md)** (20/Jul/1906 - 9/Jun/1975).
 
 ## Janitor
 
@@ -980,7 +983,7 @@ There were 2 people who worked as a Joiner Journeyman.
 
 ## Labourer
 
-There were 12 people who worked as a Labourer of some sort.
+There were 13 people who worked as a Labourer of some sort.
 
 * **[Fleming, John](people/@39983533@-john-fleming-b1827-d.md)** (about 1827 - ).
 * **[Gilchrist, Alexander](people/@97711748@-alexander-gilchrist-b1801-d1880-8-15.md)** (about 1801 - 15/Aug/1880), mentioned twice.
@@ -992,6 +995,7 @@ There were 12 people who worked as a Labourer of some sort.
 #### Agricultural Labourer
 
 * **[Paterson, William](people/@55148620@-william-paterson-b1823-d1906-4-26.md)** (about 1823 - 26/Apr/1906).
+* **[Sloan, James](people/@16524688@-james-sloan-b1826-d1901.md)** (about 1826 - before 1901).
 
 #### Blacksmith Labourer
 

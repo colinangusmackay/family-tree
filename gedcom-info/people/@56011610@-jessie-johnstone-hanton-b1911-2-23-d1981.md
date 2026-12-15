@@ -20,7 +20,7 @@ permalink: /people/i56011610
 * Father: [James Hanton](./@71830064@-james-hanton-b1880-d1922-4-20.md) (about 1880 - 20/Apr/1922)
 * Sister: [Mary Hanton](./@24857040@-mary-hanton-b1902-d1989.md) (about 1902 - 1989)
 * Brother: [William Hanton](./@19187808@-william-hanton-b1904-d1993.md) (about 1904 - 1993)
-* Brother: [James Hanton](./@30630538@-james-hanton-b1907-d1975.md) (about 1907 - 1975)
+* Brother: [James Hanton](./@30630538@-james-hanton-b1906-7-20-d1975-6-9.md) (20/Jul/1906 - 9/Jun/1975)
 * Sister: [Jane Hanton](./@65592941@-jane-hanton-b1908-d1930-9-3.md) (about 1908 - 3/Sep/1930)
 * Husband: [John Blue Watson](./@31857508@-john-blue-watson-b1909-d1963-6-9.md) (about 1909 - 9/Jun/1963)
 * Brother: [Andrew Irvine Hanton](./@53392578@-andrew-irvine-hanton-b1913-5-19-d1963-8-9.md) (19/May/1913 - 9/Aug/1963)
@@ -44,7 +44,7 @@ about 1916 | Birth of sister | [Marion Hanton](./@27083581@-marion-hanton-b1916-
 9/Jun/1963 | Death of partner | [John Blue Watson](./@31857508@-john-blue-watson-b1909-d1963-6-9.md) died in Paisley, Renfrewshire, Scotland. | [11](#11) | 
 9/Aug/1963 | Death of brother | [Andrew Irvine Hanton](./@53392578@-andrew-irvine-hanton-b1913-5-19-d1963-8-9.md) died in Paisley, Renfrewshire, Scotland. | [12](#12) | 
 1965 | Marriage | Married to X in Paisley, Renfrewshire, Scotland | [13](#13) | 
-1975 | Death of brother | [James Hanton](./@30630538@-james-hanton-b1907-d1975.md) died in Paisley, Renfrewshire, Scotland. | [14](#14) | 
+9/Jun/1975 | Death of brother | [James Hanton](./@30630538@-james-hanton-b1906-7-20-d1975-6-9.md) died in Paisley, Renfrewshire, Scotland. | [14](#14) | 
 1981 | Died | Died in Renfrew, Renfrewshire, Scotland. | [15](#15) | 
 
 ## Known Residences
@@ -191,9 +191,9 @@ Date | Occupation | Sources & Notes
 
 ### 14
 
-**1975 HANTON, JAMES (Index to the Statutory Register of Deaths 646/ 623)**
+**1975 X, JAMES (Statutory Register of Deaths 646/ 623)**
 
-* [Full text and notes](../sources/@61711087@-1975-hanton,-james-index-to-the-statutory-register-of-deaths-646-623-.md)
+* [Full text and notes](../sources/@61711087@-1975-hanton,-james-statutory-register-of-deaths-646-623-.md)
 * Responsible Agency: National Records of Scotland
 * References: 
   * 1975 D 646/ 623

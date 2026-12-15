@@ -3,15 +3,15 @@
   "Name": "Mary Bowie Sloan",
   "Gender": "Female",
   "Relationship": "Self",
-  "DateOfBirth": "about Feb/1879",
-  "DateOfDeath": "",
+  "DateOfBirth": "10/Feb/1876",
+  "DateOfDeath": "28/Mar/1964",
   "Parents": [
     {
       "Id": "i16524688",
       "Name": "James Sloan",
       "Gender": "Male",
       "Relationship": "father",
-      "DateOfBirth": "",
+      "DateOfBirth": "about 1826",
       "DateOfDeath": "before 1901",
       "Parents": []
     },
@@ -20,9 +20,28 @@
       "Name": "Margaret Kirkland",
       "Gender": "Female",
       "Relationship": "mother",
-      "DateOfBirth": "",
+      "DateOfBirth": "about 1830",
       "DateOfDeath": "",
-      "Parents": []
+      "Parents": [
+        {
+          "Id": "i61235622",
+          "Name": "Margaret Stewart",
+          "Gender": "Female",
+          "Relationship": "mother",
+          "DateOfBirth": "",
+          "DateOfDeath": "",
+          "Parents": []
+        },
+        {
+          "Id": "i49284576",
+          "Name": "Matthew Kirkland",
+          "Gender": "Male",
+          "Relationship": "father",
+          "DateOfBirth": "",
+          "DateOfDeath": "",
+          "Parents": []
+        }
+      ]
     }
   ]
 }

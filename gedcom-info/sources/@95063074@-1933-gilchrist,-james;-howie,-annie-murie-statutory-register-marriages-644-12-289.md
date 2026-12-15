@@ -90,4 +90,4 @@ Source Last Updated | 29/Apr/2026 22:37:23
 * Hunter
   * [Georgina Hunter](../people/@69291286@-georgina-hunter-b1889-d.md) (about 1889 - )
 * Sloan
-  * [Mary Bowie Sloan](../people/@59122260@-mary-bowie-sloan-b1879-2-d.md) (about Feb/1879 - )
+  * [Mary Bowie Sloan](../people/@59122260@-mary-bowie-sloan-b1876-2-10-d1964-3-28.md) (10/Feb/1876 - 28/Mar/1964)

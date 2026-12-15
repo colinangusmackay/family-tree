@@ -49,6 +49,8 @@ A list of marriages, civil partnerships and civil unions by date.
   * **4/Feb/1843** : **[John Ramsay](people/@33817858@-john-ramsay-b1813-d.md)** (1813 - ) and **[Catherine Morris](people/@33882736@-catherine-morris-b1816-d.md)** (1816 - ) at Crail, Fife, Scotland, .
 * **1847**
   * **7/Aug/1847** : **[William Paterson](people/@55148620@-william-paterson-b1823-d1906-4-26.md)** (about 1823 - 26/Apr/1906) and **[Barbara Mackenzie](people/@28263584@-barbara-mackenzie-b1823-d1884-4-27.md)** (about 1823 - 27/Apr/1884) at Knockbain, Ross and Cromarty, Scotland.
+* **1849**
+  * **24/Nov/1849** : **[James Sloan](people/@16524688@-james-sloan-b1826-d1901.md)** (about 1826 - before 1901) and **[Margaret Kirkland](people/@48501002@-margaret-kirkland-b1830-d.md)** (about 1830 - ).
 
 ### 1850s
 
@@ -170,7 +172,7 @@ A list of marriages, civil partnerships and civil unions by date.
 * **1901**
   * **22/Jan/1901** : **[Kenneth Cumming](people/@14447152@-kenneth-cumming-b1867-d.md)** (about 1867 - ) and **[Sarah Ross](people/@39957256@-sarah-ross-b1880-d.md)** (about 1880 - ).
   * **7/Aug/1901** : **[James Hanton](people/@71830064@-james-hanton-b1880-d1922-4-20.md)** (about 1880 - 20/Apr/1922) and **[Janet McKechnie](people/@47324688@-janet-mckechnie-b1879-d1949-6-29.md)** (about 1879 - 29/Jun/1949) at Paisley, Renfrewshire, Scotland.
-  * **16/Aug/1901** : **[Alexander Gilchrist](people/@61092708@-alexander-gilchrist-b1877-9-30-d.md)** (30/Sep/1877 - ) and **[Mary Bowie Sloan](people/@59122260@-mary-bowie-sloan-b1879-2-d.md)** (about Feb/1879 - ) at Maryhill, Glasgow, Scotland.
+  * **16/Aug/1901** : **[Alexander Gilchrist](people/@61092708@-alexander-gilchrist-b1877-9-30-d.md)** (30/Sep/1877 - ) and **[Mary Bowie Sloan](people/@59122260@-mary-bowie-sloan-b1876-2-10-d1964-3-28.md)** (10/Feb/1876 - 28/Mar/1964) at Maryhill, Glasgow, Scotland.
   * **31/Dec/1901** : **[John Fleming](people/@49475976@-john-fleming-b1877-3-11-d1961.md)** (11/Mar/1877 - before 1961) and **[Agnes Rennie](people/@57426108@-agnes-rennie-b1878-d1961-2-7.md)** (1878 - 7/Feb/1961) at Blackburn, West Lothian, Scotland.
 * **1903**
   * **11/Nov/1903** : **[Donald Ross](people/@4496220@-donald-ross-b1872-8-30-d.md)** (30/Aug/1872 - ) and **[Ollie E Walker](people/@42365832@-ollie-e-walker-b1872-d.md)** (about 1872 - ) at Boyne City, Charlevoix County, Michigan, United States of America.
@@ -248,7 +250,7 @@ A list of marriages, civil partnerships and civil unions by date.
   * **Jul/1932** : **[Cyril Stead](people/@61214710@-cyril-stead-b1908-3-11-d1980-11-25.md)** (11/Mar/1908 - 25/Nov/1980) and **[Clara Fawley](people/@7539126@-clara-fawley-b1912-4-20-d1993-8-12.md)** (20/Apr/1912 - 12/Aug/1993) at Dewsbury, Yorkshire, England.
 * **1933**
   * **31/Aug/1933** : **[James Gilchrist](people/@43287262@-james-gilchrist-b1904-9-9-d1998.md)** (9/Sep/1904 - 1998) and **[Annie Murie Howie](people/@89893535@-annie-murie-howie-b1912-3-19-d.md)** (19/Mar/1912 - ) at Glasgow, Scotland, .
-  * **29/Dec/1933** : **[James Hanton](people/@30630538@-james-hanton-b1907-d1975.md)** (about 1907 - 1975) and **[Mary Elizabeth Flood](people/@28471390@-mary-elizabeth-flood-b1921-d.md)** (about 1921 - ) at Paisley, Renfrewshire, Scotland.
+  * **29/Dec/1933** : **[James Hanton](people/@30630538@-james-hanton-b1906-7-20-d1975-6-9.md)** (20/Jul/1906 - 9/Jun/1975) and **[Mary Elizabeth Flood](people/@28471390@-mary-elizabeth-flood-b1921-d.md)** (about 1921 - ) at Paisley, Renfrewshire, Scotland.
 * **1934**
   * **9/Feb/1934** : **[Alexander Fraser](people/@91293396@-alexander-fraser-b1898-8-31-d1966-2-17.md)** (31/Aug/1898 - 17/Feb/1966) and **[Jean Grant](people/@81075921@-jean-grant-b1902-6-30-d1971-10-31.md)** (30/Jun/1902 - 31/Oct/1971) at Dornoch, Sutherland, Scotland.
   * **2/Mar/1934** : **[Kenneth Fraser](people/@91376191@-kenneth-fraser-b1877-10-19-d1954-5-9.md)** (19/Oct/1877 - 9/May/1954) and **[Margaret Moyes Mackay](people/@178005@-margaret-moyes-mackay-b1901-6-27-d1973-8-24.md)** (27/Jun/1901 - 24/Aug/1973) at Dornoch, Sutherland, Scotland.

@@ -139,7 +139,7 @@ permalink: /indexes/by-birth-location
 - **[Hunter, James](people/@13263378@-james-hunter-b-d.md)**
 - **[Irvine, John](people/@43682238@-john-irvine-b-d.md)**
 - **[Johnson, Ann](people/@85807260@-ann-johnson-b-d.md)**
-- **[Kirkland, Margaret](people/@48501002@-margaret-kirkland-b-d.md)**
+- **[Kirkland, Matthew](people/@49284576@-matthew-kirkland-b-d.md)**
 - **[LaFavre, Stasia](people/@16839684@-stasia-lafavre-b-d2018.md)** ( - before 2018)
 - **[Lawrence, Margaret Kinnomond](people/@71043319@-margaret-kinnomond-lawrence-b1906-d.md)** (1906 - )
 - **[Lawrence, William](people/@1090404@-william-lawrence-b-d.md)**
@@ -244,7 +244,7 @@ permalink: /indexes/by-birth-location
 - **[McIver, Elizabeth](people/@80366022@-elizabeth-mciver-b-d1914.md)** ( - 1914)
 - **[McIver, Roderick](people/@91038040@-roderick-mciver-b1821-d1878-10-11.md)** (about 1821 - 11/Oct/1878)
 - **[McIver, Rodrick](people/@53638178@-rodrick-mciver-b-d.md)**
-- **[McKay, John](people/@25989156@-john-mckay-b-d1855.md)** ( - before 1855)
+- **[McKay, John](people/@25989156@-john-mckay-b-d1851.md)** ( - before 1851)
 - **[McKechnie, Janet](people/@47324688@-janet-mckechnie-b1879-d1949-6-29.md)** (about 1879 - 29/Jun/1949)
 - **[McKechnie, William](people/@95027126@-william-mckechnie-b-d.md)**
 - **[McKenzie, Murdoch](people/@1568232@-murdoch-mckenzie-b-d.md)**
@@ -340,7 +340,6 @@ permalink: /indexes/by-birth-location
 - **[Russell, Alexander McGregor](people/@72370350@-alexander-mcgregor-russell-b-d.md)**
 - **[Russell, Martha](people/@30062456@-martha-russell-b1916-d1963.md)** (about 1916 - before 1963)
 - **[Sherwood, Clara](people/@79435398@-clara-sherwood-b-d.md)**
-- **[Sloan, James](people/@16524688@-james-sloan-b-d1901.md)** ( - before 1901)
 - **[Smith, Alice](people/@77089636@-alice-smith-b-d.md)**
 - **[Smith, Alice](people/@30782592@-alice-smith-b1890-d.md)** (about 1890 - )
 - **[Smith, John](people/@64841197@-john-smith-b-d.md)**
@@ -351,6 +350,7 @@ permalink: /indexes/by-birth-location
 - **[Steel, Janet](people/@22623536@-janet-steel-b1840-d.md)** (about 1840 - )
 - **[Steel, Mungo](people/@34546752@-mungo-steel-b-d1866.md)** ( - before 1866)
 - **[Stevens, Thomas](people/@21623356@-thomas-stevens-b1918-8-21-d1971-4-6.md)** (21/Aug/1918 - 6/Apr/1971)
+- **[Stewart, Margaret](people/@61235622@-margaret-stewart-b-d.md)**
 - **[Stewart, Roxannah](people/@56480720@-roxannah-stewart-b-d.md)**
 - **[Stobie, Robina](people/@73873122@-robina-stobie-b-d.md)**
 - **[Sunderland, Thomas](people/@33156539@-thomas-sunderland-b1864-d.md)** (about 1864 - )
@@ -556,6 +556,12 @@ permalink: /indexes/by-birth-location
 
 - **[Gillie, Andrew](people/@60068056@-andrew-gillie-b1868-12-28-d.md)** (28/Dec/1868 - )
 
+### Dumbartonshire
+
+#### New Kilpatrick
+
+- **[Sloan, James](people/@11788031@-james-sloan-b1869-2-8-d.md)** (8/Feb/1869 - )
+
 ### Dumfries and Galloway
 
 #### Canonbie
@@ -716,7 +722,7 @@ permalink: /indexes/by-birth-location
 - **[Crawford, Mary Hendry](people/@465270@-mary-hendry-crawford-b1912-3-22-d1991.md)** (22/Mar/1912 - 1991)
 - **[Gilchrist, James](people/@43287262@-james-gilchrist-b1904-9-9-d1998.md)** (9/Sep/1904 - 1998)
 - **[Hanton, Andrew Irvine](people/@53392578@-andrew-irvine-hanton-b1913-5-19-d1963-8-9.md)** (19/May/1913 - 9/Aug/1963)
-- **[Hanton, James](people/@30630538@-james-hanton-b1907-d1975.md)** (about 1907 - 1975)
+- **[Hanton, James](people/@30630538@-james-hanton-b1906-7-20-d1975-6-9.md)** (20/Jul/1906 - 9/Jun/1975)
 - **[Hanton, Jane](people/@65592941@-jane-hanton-b1908-d1930-9-3.md)** (about 1908 - 3/Sep/1930)
 - **[Hanton, Jessie Johnstone](people/@56011610@-jessie-johnstone-hanton-b1911-2-23-d1981.md)** (23/Feb/1911 - 1981)
 - **[Hanton, Marion](people/@27083581@-marion-hanton-b1916-d2014.md)** (about 1916 - 2014)
@@ -757,7 +763,7 @@ permalink: /indexes/by-birth-location
 #### Maryhill
 
 - **[Gilchrist, David](people/@16272572@-david-gilchrist-b1901-11-d.md)** (about Nov/1901 - )
-- **[Sloan, Mary Bowie](people/@59122260@-mary-bowie-sloan-b1879-2-d.md)** (about Feb/1879 - )
+- **[Sloan, Mary Bowie](people/@59122260@-mary-bowie-sloan-b1876-2-10-d1964-3-28.md)** (10/Feb/1876 - 28/Mar/1964)
 
 ### Glasgow City
 
@@ -844,6 +850,10 @@ permalink: /indexes/by-birth-location
 - **[Hanton, Mary](people/@24857040@-mary-hanton-b1902-d1989.md)** (about 1902 - 1989)
 - **[Hanton, William](people/@19187808@-william-hanton-b1904-d1993.md)** (about 1904 - 1993)
 
+#### Renfrew
+
+- **[Sloan, Agnes](people/@74663064@-agnes-sloan-b1872-d.md)** (about 1872 - )
+
 ### Ross and Cromarty
 
 #### Achiltibue
@@ -893,6 +903,13 @@ permalink: /indexes/by-birth-location
 - **[McIver, John](people/@29848128@-john-mciver-b1870-d.md)** (1870 - )
 - **[McIver, Norman](people/@51505118@-norman-mciver-b1865-d.md)** (1865 - )
 - **[McIver, Roderick](people/@54470962@-roderick-mciver-b1867-d.md)** (1867 - )
+
+### South Ayrshire
+
+#### Kirkoswald
+
+- **[Kirkland, Margaret](people/@48501002@-margaret-kirkland-b1830-d.md)** (about 1830 - )
+- **[Sloan, James](people/@16524688@-james-sloan-b1826-d1901.md)** (about 1826 - before 1901)
 
 ### South Lanarkshire
 

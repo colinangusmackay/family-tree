@@ -393,6 +393,7 @@ permalink: /indexes/by-residence-location
 - **[Paterson, Isabella](people/@24882788@-isabella-paterson-b1850-d1923-2-27.md)** (1850 - 27/Feb/1923)
 - **[Paton, John](people/@5211114@-john-paton-b1894-d.md)** (about 1894 - )
 - **[Seaton, Margaret Dickson](people/@45571672@-margaret-dickson-seaton-b1856-d.md)** (about 1856 - )
+- **[Sloan, Mary Bowie](people/@59122260@-mary-bowie-sloan-b1876-2-10-d1964-3-28.md)** (10/Feb/1876 - 28/Mar/1964)
 - **[Steel, Janet](people/@22623536@-janet-steel-b1840-d.md)** (about 1840 - )
 - **[Thomson, Agnes Watson](people/@96590245@-agnes-watson-thomson-b1892-d.md)** (about 1892 - )
 - **[Will, George](people/@39711353@-george-will-b1861-d.md)** (about 1861 - )
@@ -405,11 +406,15 @@ permalink: /indexes/by-residence-location
 - **[Gilchrist, Alexander](people/@61092708@-alexander-gilchrist-b1877-9-30-d.md)** (30/Sep/1877 - )
 - **[Gilchrist, David](people/@16272572@-david-gilchrist-b1901-11-d.md)** (about Nov/1901 - )
 - **[Gilchrist, James](people/@43287262@-james-gilchrist-b1904-9-9-d1998.md)** (9/Sep/1904 - 1998)
-- **[Sloan, Mary Bowie](people/@59122260@-mary-bowie-sloan-b1879-2-d.md)** (about Feb/1879 - )
+- **[Sloan, Mary Bowie](people/@59122260@-mary-bowie-sloan-b1876-2-10-d1964-3-28.md)** (10/Feb/1876 - 28/Mar/1964)
 
 #### Maryhill
 
-- **[Sloan, Mary Bowie](people/@59122260@-mary-bowie-sloan-b1879-2-d.md)** (about Feb/1879 - )
+- **[Kirkland, Margaret](people/@48501002@-margaret-kirkland-b1830-d.md)** (about 1830 - )
+- **[Sloan, Agnes](people/@74663064@-agnes-sloan-b1872-d.md)** (about 1872 - )
+- **[Sloan, James](people/@16524688@-james-sloan-b1826-d1901.md)** (about 1826 - before 1901)
+- **[Sloan, James](people/@11788031@-james-sloan-b1869-2-8-d.md)** (8/Feb/1869 - )
+- **[Sloan, Mary Bowie](people/@59122260@-mary-bowie-sloan-b1876-2-10-d1964-3-28.md)** (10/Feb/1876 - 28/Mar/1964)
 
 ### Highland
 
@@ -516,7 +521,7 @@ permalink: /indexes/by-residence-location
 - **[Flood, Mary Elizabeth](people/@28471390@-mary-elizabeth-flood-b1921-d.md)** (about 1921 - )
 - **[Hanton, Andrew Irvine](people/@53392578@-andrew-irvine-hanton-b1913-5-19-d1963-8-9.md)** (19/May/1913 - 9/Aug/1963)
 - **[Hanton, James](people/@71830064@-james-hanton-b1880-d1922-4-20.md)** (about 1880 - 20/Apr/1922)
-- **[Hanton, James](people/@30630538@-james-hanton-b1907-d1975.md)** (about 1907 - 1975)
+- **[Hanton, James](people/@30630538@-james-hanton-b1906-7-20-d1975-6-9.md)** (20/Jul/1906 - 9/Jun/1975)
 - **[Hanton, Jane](people/@65592941@-jane-hanton-b1908-d1930-9-3.md)** (about 1908 - 3/Sep/1930)
 - **[Hanton, Jessie Johnstone](people/@56011610@-jessie-johnstone-hanton-b1911-2-23-d1981.md)** (23/Feb/1911 - 1981)
 - **[Hanton, John](people/@30651959@-john-hanton-b1921-1-2-d2009.md)** (2/Jan/1921 - 2009)
@@ -572,6 +577,17 @@ permalink: /indexes/by-residence-location
 - **[McIver, Roderick](people/@91038040@-roderick-mciver-b1821-d1878-10-11.md)** (about 1821 - 11/Oct/1878)
 - **[McIver, Roderick](people/@54470962@-roderick-mciver-b1867-d.md)** (1867 - )
 - **[McLean, Annie](people/@68658880@-annie-mclean-b1835-d.md)** (about 1835 - )
+
+### South Ayrshire
+
+#### Kirkmichael
+
+- **[Kirkland, Matthew](people/@49284576@-matthew-kirkland-b-d.md)**
+- **[Stewart, Margaret](people/@61235622@-margaret-stewart-b-d.md)**
+
+#### Kirkoswald
+
+- **[Kirkland, Margaret](people/@48501002@-margaret-kirkland-b1830-d.md)** (about 1830 - )
 
 ### South Lanarkshire
 

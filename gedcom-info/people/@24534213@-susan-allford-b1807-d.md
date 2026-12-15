@@ -14,7 +14,7 @@ permalink: /people/i24534213
 
 ## Immediate Family
 
-* Partner: [John McKay](./@25989156@-john-mckay-b-d1855.md) ( - before 1855)
+* Partner: [John McKay](./@25989156@-john-mckay-b-d1851.md) ( - before 1851)
 * Daughter: [Susan McKay](./@29671874@-susan-mckay-b1833-4-d1886.md) (Apr/1833 - before 1886)
 * Daughter: [Margaret McKay](./@76218830@-margaret-mckay-b1842-d.md) (about 1842 - )
 
@@ -23,9 +23,9 @@ permalink: /people/i24534213
 Date | Item | Description | Sources | Notes
 ---|---|---|---|---
 about 1807 | Born | Born in , Ireland. | [1](#1) | 
-Apr/1833 | Birth of daughter | [Susan McKay](./@29671874@-susan-mckay-b1833-4-d1886.md) born to [John McKay](./@25989156@-john-mckay-b-d1855.md) and [Susan Allford](./@24534213@-susan-allford-b1807-d.md) in , County Donegal, Ireland. | [2](#2), [3](#3) | 
-about 1842 | Birth of daughter | [Margaret McKay](./@76218830@-margaret-mckay-b1842-d.md) born to [John McKay](./@25989156@-john-mckay-b-d1855.md) and [Susan Allford](./@24534213@-susan-allford-b1807-d.md) in Glasgow, Scotland. | [1](#1) | 
-before 1855 | Death of partner | [John McKay](./@25989156@-john-mckay-b-d1855.md) died. | [2](#2) | 
+Apr/1833 | Birth of daughter | [Susan McKay](./@29671874@-susan-mckay-b1833-4-d1886.md) born to [John McKay](./@25989156@-john-mckay-b-d1851.md) and [Susan Allford](./@24534213@-susan-allford-b1807-d.md) in , County Donegal, Ireland. | [2](#2), [3](#3) | 
+about 1842 | Birth of daughter | [Margaret McKay](./@76218830@-margaret-mckay-b1842-d.md) born to [John McKay](./@25989156@-john-mckay-b-d1851.md) and [Susan Allford](./@24534213@-susan-allford-b1807-d.md) in Glasgow, Scotland. | [1](#1) | 
+before 1851 | Death of partner | [John McKay](./@25989156@-john-mckay-b-d1851.md) died. | [2](#2) | 
 before 1886 | Death of daughter | [Susan McKay](./@29671874@-susan-mckay-b1833-4-d1886.md) died. | [4](#4) | 
 
 ## Known Residences

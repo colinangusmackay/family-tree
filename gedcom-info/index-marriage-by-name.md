@@ -134,7 +134,7 @@ A list of marriages, civil partnerships and civil unions by family name. There w
 
 ## Flood
 
-  * **[Mary Elizabeth Flood](people/@28471390@-mary-elizabeth-flood-b1921-d.md)** (about 1921 - ) and **[James Hanton](people/@30630538@-james-hanton-b1907-d1975.md)** (about 1907 - 1975) **on 29th of December 1933** at Paisley, Renfrewshire, Scotland.
+  * **[Mary Elizabeth Flood](people/@28471390@-mary-elizabeth-flood-b1921-d.md)** (about 1921 - ) and **[James Hanton](people/@30630538@-james-hanton-b1906-7-20-d1975-6-9.md)** (20/Jul/1906 - 9/Jun/1975) **on 29th of December 1933** at Paisley, Renfrewshire, Scotland.
 
 ## Fraser
 
@@ -169,7 +169,7 @@ A list of marriages, civil partnerships and civil unions by family name. There w
 ## Gilchrist
 
   * **[Alexander Gilchrist](people/@97711748@-alexander-gilchrist-b1801-d1880-8-15.md)** (about 1801 - 15/Aug/1880) and **[Elizabeth Irvine](people/@66882518@-elizabeth-irvine-b1801-5-10-d1874-12-2.md)** (10/May/1801 - 2/Dec/1874) **on 7th of May 1824** at Lamington, South Lanarkshire, Scotland.
-  * **[Alexander Gilchrist](people/@61092708@-alexander-gilchrist-b1877-9-30-d.md)** (30/Sep/1877 - ) and **[Mary Bowie Sloan](people/@59122260@-mary-bowie-sloan-b1879-2-d.md)** (about Feb/1879 - ) **on 16th of August 1901** at Maryhill, Glasgow, Scotland.
+  * **[Alexander Gilchrist](people/@61092708@-alexander-gilchrist-b1877-9-30-d.md)** (30/Sep/1877 - ) and **[Mary Bowie Sloan](people/@59122260@-mary-bowie-sloan-b1876-2-10-d1964-3-28.md)** (10/Feb/1876 - 28/Mar/1964) **on 16th of August 1901** at Maryhill, Glasgow, Scotland.
   * **[David Gilchrist](people/@89232476@-david-gilchrist-b1843-4-7-d.md)** (7/Apr/1843 - ) and **[Janet Steel](people/@22623536@-janet-steel-b1840-d.md)** (about 1840 - ) **on 8th of June 1866** at Biggar, South Lanarkshire, Scotland.
   * **[James Gilchrist](people/@43287262@-james-gilchrist-b1904-9-9-d1998.md)** (9/Sep/1904 - 1998) and **[Annie Murie Howie](people/@89893535@-annie-murie-howie-b1912-3-19-d.md)** (19/Mar/1912 - ) **on 31st of August 1933** at Glasgow, Scotland, .
 
@@ -195,7 +195,7 @@ A list of marriages, civil partnerships and civil unions by family name. There w
 
   * **[Andrew Irvine Hanton](people/@53392578@-andrew-irvine-hanton-b1913-5-19-d1963-8-9.md)** (19/May/1913 - 9/Aug/1963) and **[Martha Russell](people/@30062456@-martha-russell-b1916-d1963.md)** (about 1916 - before 1963) **on 18th of August 1944** at Paisley, Renfrewshire, Scotland.
   * **[James Hanton](people/@71830064@-james-hanton-b1880-d1922-4-20.md)** (about 1880 - 20/Apr/1922) and **[Janet McKechnie](people/@47324688@-janet-mckechnie-b1879-d1949-6-29.md)** (about 1879 - 29/Jun/1949) **on 7th of August 1901** at Paisley, Renfrewshire, Scotland.
-  * **[James Hanton](people/@30630538@-james-hanton-b1907-d1975.md)** (about 1907 - 1975) and **[Mary Elizabeth Flood](people/@28471390@-mary-elizabeth-flood-b1921-d.md)** (about 1921 - ) **on 29th of December 1933** at Paisley, Renfrewshire, Scotland.
+  * **[James Hanton](people/@30630538@-james-hanton-b1906-7-20-d1975-6-9.md)** (20/Jul/1906 - 9/Jun/1975) and **[Mary Elizabeth Flood](people/@28471390@-mary-elizabeth-flood-b1921-d.md)** (about 1921 - ) **on 29th of December 1933** at Paisley, Renfrewshire, Scotland.
   * **[Jessie Johnstone Hanton](people/@56011610@-jessie-johnstone-hanton-b1911-2-23-d1981.md)** (23/Feb/1911 - 1981) and **[John Blue Watson](people/@31857508@-john-blue-watson-b1909-d1963-6-9.md)** (about 1909 - 9/Jun/1963) **on 7th of February 1930** at Paisley, Renfrewshire, Scotland.
   * **[Jessie Johnstone Hanton](people/@56011610@-jessie-johnstone-hanton-b1911-2-23-d1981.md)** (23/Feb/1911 - 1981) and X **in 1965** at Paisley, Renfrewshire, Scotland.
   * **[Johnina Hanton](people/@68592798@-johnina-hanton-b1919-2-12-d2000.md)** (12/Feb/1919 - 2000) and **[Alexander Napier](people/@80968928@-alexander-napier-b1913-5-2-d1994-6-25.md)** (2/May/1913 - 25/Jun/1994) **on 22nd of December 1945** at Paisley, Renfrewshire, Scotland.
@@ -249,6 +249,10 @@ A list of marriages, civil partnerships and civil unions by family name. There w
 
   * **[Elizabeth Irvine](people/@66882518@-elizabeth-irvine-b1801-5-10-d1874-12-2.md)** (10/May/1801 - 2/Dec/1874) and **[Alexander Gilchrist](people/@97711748@-alexander-gilchrist-b1801-d1880-8-15.md)** (about 1801 - 15/Aug/1880) **on 7th of May 1824** at Lamington, South Lanarkshire, Scotland.
   * **[John Irvine](people/@43682238@-john-irvine-b-d.md)** and **[Helen Connel](people/@33340775@-helen-connel-b-d.md)** **about February 1897** at Douglas, South Lanarkshire, Scotland.
+
+## Kirkland
+
+  * **[Margaret Kirkland](people/@48501002@-margaret-kirkland-b1830-d.md)** (about 1830 - ) and **[James Sloan](people/@16524688@-james-sloan-b1826-d1901.md)** (about 1826 - before 1901) **on 24th of November 1849**.
 
 ## Lawrence
 
@@ -579,7 +583,8 @@ A list of marriages, civil partnerships and civil unions by family name. There w
 
 ## Sloan
 
-  * **[Mary Bowie Sloan](people/@59122260@-mary-bowie-sloan-b1879-2-d.md)** (about Feb/1879 - ) and **[Alexander Gilchrist](people/@61092708@-alexander-gilchrist-b1877-9-30-d.md)** (30/Sep/1877 - ) **on 16th of August 1901** at Maryhill, Glasgow, Scotland.
+  * **[James Sloan](people/@16524688@-james-sloan-b1826-d1901.md)** (about 1826 - before 1901) and **[Margaret Kirkland](people/@48501002@-margaret-kirkland-b1830-d.md)** (about 1830 - ) **on 24th of November 1849**.
+  * **[Mary Bowie Sloan](people/@59122260@-mary-bowie-sloan-b1876-2-10-d1964-3-28.md)** (10/Feb/1876 - 28/Mar/1964) and **[Alexander Gilchrist](people/@61092708@-alexander-gilchrist-b1877-9-30-d.md)** (30/Sep/1877 - ) **on 16th of August 1901** at Maryhill, Glasgow, Scotland.
 
 ## Smith
 

@@ -444,6 +444,66 @@
     }
   },
   {
+    "id": "i11788031",
+    "nameParts": [
+      "james",
+      "sloan"
+    ],
+    "wholeNames": [
+      "James Sloan"
+    ],
+    "birth": {
+      "date": {
+        "prose": "on 8th of February 1869",
+        "type": "date",
+        "calendar": "gregorian",
+        "start": {
+          "year": 1869,
+          "month": 2,
+          "day": 8
+        },
+        "end": {
+          "year": 1869,
+          "month": 2,
+          "day": 8
+        }
+      },
+      "place": {
+        "fullPlace": "New Kilpatrick, Dumbartonshire, Scotland",
+        "placeParts": [
+          "new kilpatrick",
+          "dumbartonshire",
+          "scotland"
+        ]
+      }
+    },
+    "residences": [
+      {
+        "place": {
+          "fullPlace": "Maryhill, Glasgow, Scotland",
+          "placeParts": [
+            "maryhill",
+            "glasgow",
+            "scotland"
+          ]
+        },
+        "dates": [
+          {
+            "prose": "in 1881",
+            "type": "date",
+            "calendar": "gregorian",
+            "start": {
+              "year": 1881
+            },
+            "end": {
+              "year": 1881
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "i11801376",
     "nameParts": [
       "clark",
@@ -2725,6 +2785,27 @@
     "wholeNames": [
       "James Sloan"
     ],
+    "birth": {
+      "date": {
+        "prose": "about 1826",
+        "type": "about",
+        "calendar": "gregorian",
+        "start": {
+          "year": 1826
+        },
+        "end": {
+          "year": 1826
+        }
+      },
+      "place": {
+        "fullPlace": "Kirkoswald, South Ayrshire, Scotland",
+        "placeParts": [
+          "kirkoswald",
+          "south ayrshire",
+          "scotland"
+        ]
+      }
+    },
     "death": {
       "date": {
         "prose": "before 1901",
@@ -2734,7 +2815,63 @@
           "year": 1901
         }
       }
-    }
+    },
+    "marriages": [
+      {
+        "spouse": "i48501002",
+        "date": {
+          "prose": "on 24th of November 1849",
+          "type": "date",
+          "calendar": "gregorian",
+          "start": {
+            "year": 1849,
+            "month": 11,
+            "day": 24
+          },
+          "end": {
+            "year": 1849,
+            "month": 11,
+            "day": 24
+          }
+        }
+      }
+    ],
+    "residences": [
+      {
+        "place": {
+          "fullPlace": "Maryhill, Glasgow, Scotland",
+          "placeParts": [
+            "maryhill",
+            "glasgow",
+            "scotland"
+          ]
+        },
+        "dates": [
+          {
+            "prose": "in 1876",
+            "type": "date",
+            "calendar": "gregorian",
+            "start": {
+              "year": 1876
+            },
+            "end": {
+              "year": 1876
+            }
+          },
+          {
+            "prose": "in 1881",
+            "type": "date",
+            "calendar": "gregorian",
+            "start": {
+              "year": 1881
+            },
+            "end": {
+              "year": 1881
+            }
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "i16587624",
@@ -9393,11 +9530,11 @@
     ],
     "death": {
       "date": {
-        "prose": "before 1855",
+        "prose": "before 1851",
         "type": "before",
         "calendar": "gregorian",
         "end": {
-          "year": 1855
+          "year": 1851
         }
       }
     }
@@ -12470,14 +12607,18 @@
     ],
     "birth": {
       "date": {
-        "prose": "about 1907",
-        "type": "about",
+        "prose": "on 20th of July 1906",
+        "type": "date",
         "calendar": "gregorian",
         "start": {
-          "year": 1907
+          "year": 1906,
+          "month": 7,
+          "day": 20
         },
         "end": {
-          "year": 1907
+          "year": 1906,
+          "month": 7,
+          "day": 20
         }
       },
       "place": {
@@ -12490,14 +12631,18 @@
     },
     "death": {
       "date": {
-        "prose": "in 1975",
+        "prose": "on 9th of June 1975 at 17:55",
         "type": "date",
         "calendar": "gregorian",
         "start": {
-          "year": 1975
+          "year": 1975,
+          "month": 6,
+          "day": 9
         },
         "end": {
-          "year": 1975
+          "year": 1975,
+          "month": 6,
+          "day": 9
         }
       },
       "place": {
@@ -12568,6 +12713,17 @@
             },
             "end": {
               "year": 1933
+            }
+          },
+          {
+            "prose": "in 1975",
+            "type": "date",
+            "calendar": "gregorian",
+            "start": {
+              "year": 1975
+            },
+            "end": {
+              "year": 1975
             }
           }
         ]
@@ -21507,6 +21663,17 @@
             "end": {
               "year": 1933
             }
+          },
+          {
+            "prose": "in 1964",
+            "type": "date",
+            "calendar": "gregorian",
+            "start": {
+              "year": 1964
+            },
+            "end": {
+              "year": 1964
+            }
           }
         ]
       }
@@ -24908,6 +25075,106 @@
     "wholeNames": [
       "Margaret Kirkland",
       "Margaret Sloan"
+    ],
+    "birth": {
+      "date": {
+        "prose": "about 1830",
+        "type": "about",
+        "calendar": "gregorian",
+        "start": {
+          "year": 1830
+        },
+        "end": {
+          "year": 1830
+        }
+      },
+      "place": {
+        "fullPlace": "Kirkoswald, South Ayrshire, Scotland",
+        "placeParts": [
+          "kirkoswald",
+          "south ayrshire",
+          "scotland"
+        ]
+      }
+    },
+    "marriages": [
+      {
+        "spouse": "i16524688",
+        "date": {
+          "prose": "on 24th of November 1849",
+          "type": "date",
+          "calendar": "gregorian",
+          "start": {
+            "year": 1849,
+            "month": 11,
+            "day": 24
+          },
+          "end": {
+            "year": 1849,
+            "month": 11,
+            "day": 24
+          }
+        }
+      }
+    ],
+    "residences": [
+      {
+        "place": {
+          "fullPlace": "Kirkoswald, South Ayrshire, Scotland",
+          "placeParts": [
+            "kirkoswald",
+            "south ayrshire",
+            "scotland"
+          ]
+        },
+        "dates": [
+          {
+            "prose": "in 1848",
+            "type": "date",
+            "calendar": "gregorian",
+            "start": {
+              "year": 1848
+            },
+            "end": {
+              "year": 1848
+            }
+          }
+        ]
+      },
+      {
+        "place": {
+          "fullPlace": "Maryhill, Glasgow, Scotland",
+          "placeParts": [
+            "maryhill",
+            "glasgow",
+            "scotland"
+          ]
+        },
+        "dates": [
+          {
+            "prose": "in 1876",
+            "type": "date",
+            "calendar": "gregorian",
+            "start": {
+              "year": 1876
+            },
+            "end": {
+              "year": 1876
+            }
+          },
+          {
+            "prose": "in 1881",
+            "type": "date",
+            "calendar": "gregorian",
+            "start": {
+              "year": 1881
+            },
+            "end": {
+              "year": 1881
+            }
+          }
+        ]
+      }
     ]
   },
   {
@@ -25658,6 +25925,41 @@
             },
             "end": {
               "year": 1982
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "i49284576",
+    "nameParts": [
+      "kirkland",
+      "matthew"
+    ],
+    "wholeNames": [
+      "Matthew Kirkland"
+    ],
+    "residences": [
+      {
+        "place": {
+          "fullPlace": "Kirkmichael, South Ayrshire, Scotland",
+          "placeParts": [
+            "kirkmichael",
+            "south ayrshire",
+            "scotland"
+          ]
+        },
+        "dates": [
+          {
+            "prose": "in 1848",
+            "type": "date",
+            "calendar": "gregorian",
+            "start": {
+              "year": 1848
+            },
+            "end": {
+              "year": 1848
             }
           }
         ]
@@ -32136,22 +32438,48 @@
     ],
     "birth": {
       "date": {
-        "prose": "about February 1879",
-        "type": "about",
+        "prose": "on 10th of February 1876 at 16:00",
+        "type": "date",
         "calendar": "gregorian",
         "start": {
-          "year": 1879,
-          "month": 2
+          "year": 1876,
+          "month": 2,
+          "day": 10
         },
         "end": {
-          "year": 1879,
-          "month": 2
+          "year": 1876,
+          "month": 2,
+          "day": 10
         }
       },
       "place": {
         "fullPlace": "Maryhill, Glasgow, Scotland",
         "placeParts": [
           "maryhill",
+          "glasgow",
+          "scotland"
+        ]
+      }
+    },
+    "death": {
+      "date": {
+        "prose": "on 28th of March 1964 at 04:00",
+        "type": "date",
+        "calendar": "gregorian",
+        "start": {
+          "year": 1964,
+          "month": 3,
+          "day": 28
+        },
+        "end": {
+          "year": 1964,
+          "month": 3,
+          "day": 28
+        }
+      },
+      "place": {
+        "fullPlace": "Glasgow, Scotland",
+        "placeParts": [
           "glasgow",
           "scotland"
         ]
@@ -32197,6 +32525,17 @@
         },
         "dates": [
           {
+            "prose": "in 1881",
+            "type": "date",
+            "calendar": "gregorian",
+            "start": {
+              "year": 1881
+            },
+            "end": {
+              "year": 1881
+            }
+          },
+          {
             "prose": "in 1901",
             "type": "date",
             "calendar": "gregorian",
@@ -32239,6 +32578,28 @@
             },
             "end": {
               "year": 1921
+            }
+          }
+        ]
+      },
+      {
+        "place": {
+          "fullPlace": "Glasgow, Scotland",
+          "placeParts": [
+            "glasgow",
+            "scotland"
+          ]
+        },
+        "dates": [
+          {
+            "prose": "in 1964",
+            "type": "date",
+            "calendar": "gregorian",
+            "start": {
+              "year": 1964
+            },
+            "end": {
+              "year": 1964
             }
           }
         ]
@@ -33872,6 +34233,43 @@
             },
             "end": {
               "year": 1939
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "i61235622",
+    "nameParts": [
+      "kirkland",
+      "margaret",
+      "stewart"
+    ],
+    "wholeNames": [
+      "Kirkland",
+      "Margaret Stewart"
+    ],
+    "residences": [
+      {
+        "place": {
+          "fullPlace": "Kirkmichael, South Ayrshire, Scotland",
+          "placeParts": [
+            "kirkmichael",
+            "south ayrshire",
+            "scotland"
+          ]
+        },
+        "dates": [
+          {
+            "prose": "in 1848",
+            "type": "date",
+            "calendar": "gregorian",
+            "start": {
+              "year": 1848
+            },
+            "end": {
+              "year": 1848
             }
           }
         ]
@@ -41598,6 +41996,62 @@
         }
       }
     }
+  },
+  {
+    "id": "i74663064",
+    "nameParts": [
+      "agnes",
+      "sloan"
+    ],
+    "wholeNames": [
+      "Agnes Sloan"
+    ],
+    "birth": {
+      "date": {
+        "prose": "about 1872",
+        "type": "about",
+        "calendar": "gregorian",
+        "start": {
+          "year": 1872
+        },
+        "end": {
+          "year": 1872
+        }
+      },
+      "place": {
+        "fullPlace": "Renfrew, Renfrewshire, Scotland",
+        "placeParts": [
+          "renfrew",
+          "renfrewshire",
+          "scotland"
+        ]
+      }
+    },
+    "residences": [
+      {
+        "place": {
+          "fullPlace": "Maryhill, Glasgow, Scotland",
+          "placeParts": [
+            "maryhill",
+            "glasgow",
+            "scotland"
+          ]
+        },
+        "dates": [
+          {
+            "prose": "in 1881",
+            "type": "date",
+            "calendar": "gregorian",
+            "start": {
+              "year": 1881
+            },
+            "end": {
+              "year": 1881
+            }
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "i74680609",

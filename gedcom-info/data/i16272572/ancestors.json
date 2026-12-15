@@ -7,6 +7,53 @@
   "DateOfDeath": "",
   "Parents": [
     {
+      "Id": "i59122260",
+      "Name": "Mary Bowie Sloan",
+      "Gender": "Female",
+      "Relationship": "mother",
+      "DateOfBirth": "10/Feb/1876",
+      "DateOfDeath": "28/Mar/1964",
+      "Parents": [
+        {
+          "Id": "i16524688",
+          "Name": "James Sloan",
+          "Gender": "Male",
+          "Relationship": "father",
+          "DateOfBirth": "about 1826",
+          "DateOfDeath": "before 1901",
+          "Parents": []
+        },
+        {
+          "Id": "i48501002",
+          "Name": "Margaret Kirkland",
+          "Gender": "Female",
+          "Relationship": "mother",
+          "DateOfBirth": "about 1830",
+          "DateOfDeath": "",
+          "Parents": [
+            {
+              "Id": "i61235622",
+              "Name": "Margaret Stewart",
+              "Gender": "Female",
+              "Relationship": "mother",
+              "DateOfBirth": "",
+              "DateOfDeath": "",
+              "Parents": []
+            },
+            {
+              "Id": "i49284576",
+              "Name": "Matthew Kirkland",
+              "Gender": "Male",
+              "Relationship": "father",
+              "DateOfBirth": "",
+              "DateOfDeath": "",
+              "Parents": []
+            }
+          ]
+        }
+      ]
+    },
+    {
       "Id": "i61092708",
       "Name": "Alexander Gilchrist",
       "Gender": "Male",
@@ -107,34 +154,6 @@
               ]
             }
           ]
-        }
-      ]
-    },
-    {
-      "Id": "i59122260",
-      "Name": "Mary Bowie Sloan",
-      "Gender": "Female",
-      "Relationship": "mother",
-      "DateOfBirth": "about Feb/1879",
-      "DateOfDeath": "",
-      "Parents": [
-        {
-          "Id": "i16524688",
-          "Name": "James Sloan",
-          "Gender": "Male",
-          "Relationship": "father",
-          "DateOfBirth": "",
-          "DateOfDeath": "before 1901",
-          "Parents": []
-        },
-        {
-          "Id": "i48501002",
-          "Name": "Margaret Kirkland",
-          "Gender": "Female",
-          "Relationship": "mother",
-          "DateOfBirth": "",
-          "DateOfDeath": "",
-          "Parents": []
         }
       ]
     }

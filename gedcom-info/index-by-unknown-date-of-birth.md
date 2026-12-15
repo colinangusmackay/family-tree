@@ -88,6 +88,7 @@ This is a list of people who have vague or unknown dates of birth.
   * **[Smith, John](people/@3582868@-john-smith-b1825-d1898.md)** (about 1825 - before 1898)
 * **Born in 1826.**
   * **[Ross, Hugh](people/@10594034@-hugh-ross-b1826-d1875-9-5.md)** (about 1826 - 5/Sep/1875)
+  * **[Sloan, James](people/@16524688@-james-sloan-b1826-d1901.md)** (about 1826 - before 1901)
 * **Born in 1827.**
   * **[Boyle, William](people/@99276822@-william-boyle-b1827-d.md)** (about 1827 - )
   * **[Fleming, John](people/@39983533@-john-fleming-b1827-d.md)** (about 1827 - )
@@ -99,6 +100,7 @@ This is a list of people who have vague or unknown dates of birth.
 
 * **Born in 1830.**
   * **[Cowan, Agnes](people/@38031148@-agnes-cowan-b1830-d1898-7-4.md)** (about 1830 - 4/Jul/1898)
+  * **[Kirkland, Margaret](people/@48501002@-margaret-kirkland-b1830-d.md)** (about 1830 - )
 * **Born in 1831.**
   * **[Cumming, Alexander](people/@7028096@-alexander-cumming-b1831-d1884-5-7.md)** (about 1831 - 7/May/1884)
   * **[Gilchrist, Archibald](people/@45098499@-archibald-gilchrist-b1831-d1851.md)** (about 1831 - before 1851)
@@ -275,6 +277,7 @@ This is a list of people who have vague or unknown dates of birth.
 * **Born in 1872.**
   * **[Farnham, Mae](people/@53003230@-mae-farnham-b1872-d.md)** (about 1872 - )
   * **[Mackay, Jane](people/@33561724@-jane-mackay-b1872-d1934.md)** (about 1872 - after 1934)
+  * **[Sloan, Agnes](people/@74663064@-agnes-sloan-b1872-d.md)** (about 1872 - )
   * **[Walker, Ollie E](people/@42365832@-ollie-e-walker-b1872-d.md)** (about 1872 - )
   * **[Wilson, Mary](people/@23013592@-mary-wilson-b1872-d.md)** (about 1872 - )
 * **Born in 1873.**
@@ -305,7 +308,6 @@ This is a list of people who have vague or unknown dates of birth.
 * **Born in 1879.**
   * **[Mackay, David](people/@66349958@-david-mackay-b1879-d.md)** (about 1879 - )
   * **[McKechnie, Janet](people/@47324688@-janet-mckechnie-b1879-d1949-6-29.md)** (about 1879 - 29/Jun/1949)
-  * **[Sloan, Mary Bowie](people/@59122260@-mary-bowie-sloan-b1879-2-d.md)** (about Feb/1879 - )
 
 ### 1880s
 
@@ -398,8 +400,6 @@ This is a list of people who have vague or unknown dates of birth.
 * **Born in 1905.**
   * **[Napier, John](people/@61882948@-john-napier-b1905-d.md)** (about 1905 - )
   * **[Wilson, Mary Elizabeth](people/@99819804@-mary-elizabeth-wilson-b1905-d1971-12-16.md)** (about 1905 - 16/Dec/1971)
-* **Born in 1907.**
-  * **[Hanton, James](people/@30630538@-james-hanton-b1907-d1975.md)** (about 1907 - 1975)
 * **Born in 1908.**
   * **[Hanton, Jane](people/@65592941@-jane-hanton-b1908-d1930-9-3.md)** (about 1908 - 3/Sep/1930)
 * **Born in 1909.**
@@ -513,7 +513,7 @@ This is a list of people who have vague or unknown dates of birth.
 * [James Hunter](people/@13263378@-james-hunter-b-d.md)
 * [John Irvine](people/@43682238@-john-irvine-b-d.md)
 * [Ann Johnson](people/@85807260@-ann-johnson-b-d.md)
-* [Margaret Kirkland](people/@48501002@-margaret-kirkland-b-d.md)
+* [Matthew Kirkland](people/@49284576@-matthew-kirkland-b-d.md)
 * [Stasia LaFavre](people/@16839684@-stasia-lafavre-b-d2018.md) ( - before 2018)
 * [William Lawrence](people/@1090404@-william-lawrence-b-d.md)
 * [Andrew Lenox](people/@61792169@-andrew-lenox-b-d.md)
@@ -552,7 +552,7 @@ This is a list of people who have vague or unknown dates of birth.
 * [Mary McFynn](people/@36976172@-mary-mcfynn-b-d1855.md) ( - before 1855)
 * [Elizabeth McIver](people/@80366022@-elizabeth-mciver-b-d1914.md) ( - 1914)
 * [Rodrick McIver](people/@53638178@-rodrick-mciver-b-d.md)
-* [John McKay](people/@25989156@-john-mckay-b-d1855.md) ( - before 1855)
+* [John McKay](people/@25989156@-john-mckay-b-d1851.md) ( - before 1851)
 * [William McKechnie](people/@95027126@-william-mckechnie-b-d.md)
 * [Murdoch McKenzie](people/@1568232@-murdoch-mckenzie-b-d.md)
 * [William McKnight](people/@38388851@-william-mcknight-b-d1886.md) ( - before 1886)
@@ -594,11 +594,11 @@ This is a list of people who have vague or unknown dates of birth.
 * [Agnes Russell](people/@37924612@-agnes-russell-b-d.md)
 * [Alexander McGregor Russell](people/@72370350@-alexander-mcgregor-russell-b-d.md)
 * [Clara Sherwood](people/@79435398@-clara-sherwood-b-d.md)
-* [James Sloan](people/@16524688@-james-sloan-b-d1901.md) ( - before 1901)
 * [Alice Smith](people/@77089636@-alice-smith-b-d.md)
 * [John Smith](people/@64841197@-john-smith-b-d.md)
 * [William Smith](people/@77031673@-william-smith-b-d.md)
 * [Mungo Steel](people/@34546752@-mungo-steel-b-d1866.md) ( - before 1866)
+* [Margaret Stewart](people/@61235622@-margaret-stewart-b-d.md)
 * [Roxannah Stewart](people/@56480720@-roxannah-stewart-b-d.md)
 * [Robina Stobie](people/@73873122@-robina-stobie-b-d.md)
 * [Andrew Sutherland](people/@91612548@-andrew-sutherland-b-d1900.md) ( - after 1900)

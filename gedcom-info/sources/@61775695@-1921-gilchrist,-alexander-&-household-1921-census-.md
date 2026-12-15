@@ -112,11 +112,13 @@ Source Last Updated | 21/May/2026 23:27:00
   * [Jane Gilchrist](../people/@37120552@-jane-gilchrist-b1871-d.md) (about 1871 - )
   * [Mary Gilchrist](../people/@52398826@-mary-gilchrist-b1867-d.md) (about 1867 - )
 * Kirkland
-  * [Margaret Kirkland](../people/@48501002@-margaret-kirkland-b-d.md)
+  * [Margaret Kirkland](../people/@48501002@-margaret-kirkland-b1830-d.md) (about 1830 - )
 * Robert /Gilchrist
   * [MungoRobert Gilchrist](../people/@12769933@-mungorobert-gilchrist-b1865-d.md) (about 1865 - )
 * Sloan
-  * [James Sloan](../people/@16524688@-james-sloan-b-d1901.md) ( - before 1901)
-  * [Mary Bowie Sloan](../people/@59122260@-mary-bowie-sloan-b1879-2-d.md) (about Feb/1879 - )
+  * [Agnes Sloan](../people/@74663064@-agnes-sloan-b1872-d.md) (about 1872 - )
+  * [James Sloan](../people/@16524688@-james-sloan-b1826-d1901.md) (about 1826 - before 1901)
+  * [James Sloan](../people/@11788031@-james-sloan-b1869-2-8-d.md) (8/Feb/1869 - )
+  * [Mary Bowie Sloan](../people/@59122260@-mary-bowie-sloan-b1876-2-10-d1964-3-28.md) (10/Feb/1876 - 28/Mar/1964)
 * Steel
   * [Janet Steel](../people/@22623536@-janet-steel-b1840-d.md) (about 1840 - )

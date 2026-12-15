@@ -1,0 +1,47 @@
+﻿{
+  "Id": "i11788031",
+  "Name": "James Sloan",
+  "Gender": "Male",
+  "Relationship": "Self",
+  "DateOfBirth": "8/Feb/1869",
+  "DateOfDeath": "",
+  "Parents": [
+    {
+      "Id": "i16524688",
+      "Name": "James Sloan",
+      "Gender": "Male",
+      "Relationship": "father",
+      "DateOfBirth": "about 1826",
+      "DateOfDeath": "before 1901",
+      "Parents": []
+    },
+    {
+      "Id": "i48501002",
+      "Name": "Margaret Kirkland",
+      "Gender": "Female",
+      "Relationship": "mother",
+      "DateOfBirth": "about 1830",
+      "DateOfDeath": "",
+      "Parents": [
+        {
+          "Id": "i61235622",
+          "Name": "Margaret Stewart",
+          "Gender": "Female",
+          "Relationship": "mother",
+          "DateOfBirth": "",
+          "DateOfDeath": "",
+          "Parents": []
+        },
+        {
+          "Id": "i49284576",
+          "Name": "Matthew Kirkland",
+          "Gender": "Male",
+          "Relationship": "father",
+          "DateOfBirth": "",
+          "DateOfDeath": "",
+          "Parents": []
+        }
+      ]
+    }
+  ]
+}

@@ -3,16 +3,34 @@
   "Name": "Margaret Kirkland",
   "Gender": "Female",
   "Relationship": "Self",
-  "DateOfBirth": "",
+  "DateOfBirth": "about 1830",
   "DateOfDeath": "",
   "Children": [
+    {
+      "Id": "i11788031",
+      "Name": "James Sloan",
+      "Gender": "Male",
+      "Relationship": "son",
+      "DateOfBirth": "8/Feb/1869",
+      "DateOfDeath": "",
+      "Children": []
+    },
+    {
+      "Id": "i74663064",
+      "Name": "Agnes Sloan",
+      "Gender": "Male",
+      "Relationship": "son",
+      "DateOfBirth": "about 1872",
+      "DateOfDeath": "",
+      "Children": []
+    },
     {
       "Id": "i59122260",
       "Name": "Mary Bowie Sloan",
       "Gender": "Female",
       "Relationship": "daughter",
-      "DateOfBirth": "about Feb/1879",
-      "DateOfDeath": "",
+      "DateOfBirth": "10/Feb/1876",
+      "DateOfDeath": "28/Mar/1964",
       "Children": [
         {
           "Id": "i16272572",

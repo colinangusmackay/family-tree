@@ -77,4 +77,4 @@ Source Last Updated | 10/May/2024 17:25:39
   * [James Flood](../people/@27080584@-james-flood-b-d.md)
   * [Mary Elizabeth Flood](../people/@28471390@-mary-elizabeth-flood-b1921-d.md) (about 1921 - )
 * Hanton
-  * [James Hanton](../people/@30630538@-james-hanton-b1907-d1975.md) (about 1907 - 1975)
+  * [James Hanton](../people/@30630538@-james-hanton-b1906-7-20-d1975-6-9.md) (20/Jul/1906 - 9/Jun/1975)

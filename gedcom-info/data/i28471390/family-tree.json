@@ -45,14 +45,26 @@
       "Id": "i30630538",
       "Name": "James Hanton",
       "Gender": "Male",
-      "DateOfBirth": "about 1907",
-      "DateOfDeath": "1975",
+      "DateOfBirth": "20/Jul/1906",
+      "DateOfDeath": "9/Jun/1975",
       "RelationToSubject": "husband",
       "DateOfMarriage": "29/Dec/1933",
       "DateOfDivorce": ""
     }
   ],
   "Children": [
+    {
+      "Id": "i72331524",
+      "Name": "X",
+      "Gender": "Female",
+      "DateOfBirth": "1935",
+      "DateOfDeath": "",
+      "RelationToSubject": "daughter",
+      "ParentIds": [
+        "i30630538",
+        "i28471390"
+      ]
+    },
     {
       "Id": "i38568338",
       "Name": "X",

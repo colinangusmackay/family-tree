@@ -9,7 +9,7 @@ permalink: /people/i76218830
 
 ## Immediate Family
 
-* Father: [John McKay](./@25989156@-john-mckay-b-d1855.md) ( - before 1855)
+* Father: [John McKay](./@25989156@-john-mckay-b-d1851.md) ( - before 1851)
 * Mother: [Susan Allford](./@24534213@-susan-allford-b1807-d.md) (about 1807 - )
 * Sister: [Susan McKay](./@29671874@-susan-mckay-b1833-4-d1886.md) (Apr/1833 - before 1886)
 
@@ -17,8 +17,8 @@ permalink: /people/i76218830
 
 Date | Item | Description | Sources | Notes
 ---|---|---|---|---
-about 1842 | Born | Born to [John McKay](./@25989156@-john-mckay-b-d1855.md) and [Susan Allford](./@24534213@-susan-allford-b1807-d.md) in Glasgow, Scotland. | [1](#1) | 
-before 1855 | Death of father | [John McKay](./@25989156@-john-mckay-b-d1855.md) died. | [2](#2) | 
+about 1842 | Born | Born to [John McKay](./@25989156@-john-mckay-b-d1851.md) and [Susan Allford](./@24534213@-susan-allford-b1807-d.md) in Glasgow, Scotland. | [1](#1) | 
+before 1851 | Death of father | [John McKay](./@25989156@-john-mckay-b-d1851.md) died. | [2](#2) | 
 before 1886 | Death of sister | [Susan McKay](./@29671874@-susan-mckay-b1833-4-d1886.md) died. | [3](#3) | 
 
 ## Footnotes

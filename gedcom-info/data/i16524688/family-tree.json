@@ -3,7 +3,7 @@
     "Id": "i16524688",
     "Name": "James Sloan",
     "Gender": "Male",
-    "DateOfBirth": "",
+    "DateOfBirth": "about 1826",
     "DateOfDeath": "before 1901"
   },
   "Parents": [],
@@ -12,7 +12,7 @@
       "Id": "i16524688",
       "Name": "James Sloan",
       "Gender": "Male",
-      "DateOfBirth": "",
+      "DateOfBirth": "about 1826",
       "DateOfDeath": "before 1901",
       "RelationToSubject": "self",
       "ParentGroupIds": []
@@ -23,20 +23,44 @@
       "Id": "i48501002",
       "Name": "Margaret Kirkland",
       "Gender": "Female",
-      "DateOfBirth": "",
+      "DateOfBirth": "about 1830",
       "DateOfDeath": "",
-      "RelationToSubject": "partner",
-      "DateOfMarriage": "",
+      "RelationToSubject": "wife",
+      "DateOfMarriage": "24/Nov/1849",
       "DateOfDivorce": ""
     }
   ],
   "Children": [
     {
+      "Id": "i11788031",
+      "Name": "James Sloan",
+      "Gender": "Male",
+      "DateOfBirth": "8/Feb/1869",
+      "DateOfDeath": "",
+      "RelationToSubject": "son",
+      "ParentIds": [
+        "i16524688",
+        "i48501002"
+      ]
+    },
+    {
+      "Id": "i74663064",
+      "Name": "Agnes Sloan",
+      "Gender": "Male",
+      "DateOfBirth": "about 1872",
+      "DateOfDeath": "",
+      "RelationToSubject": "son",
+      "ParentIds": [
+        "i16524688",
+        "i48501002"
+      ]
+    },
+    {
       "Id": "i59122260",
       "Name": "Mary Bowie Sloan",
       "Gender": "Female",
-      "DateOfBirth": "about Feb/1879",
-      "DateOfDeath": "",
+      "DateOfBirth": "10/Feb/1876",
+      "DateOfDeath": "28/Mar/1964",
       "RelationToSubject": "daughter",
       "ParentIds": [
         "i16524688",

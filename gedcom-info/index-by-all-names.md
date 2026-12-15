@@ -433,7 +433,7 @@ permalink: /indexes/by-all-names
 - **[Elizabeth Gilchrist](people/@3615140@-elisabeth-irvine-gilchrist-b1868-d1874-9-9.md)** (about 1868 - 9/Sep/1874)
 - **[Elizabeth Gilchrist](people/@14432964@-elizabeth-gilchrist-b1876-d.md)** (about 1876 - )
 - **[Gilchrist](people/@48270962@-anne-welsh-b-d.md)**
-- **[Gilchrist](people/@59122260@-mary-bowie-sloan-b1879-2-d.md)** (about Feb/1879 - )
+- **[Gilchrist](people/@59122260@-mary-bowie-sloan-b1876-2-10-d1964-3-28.md)** (10/Feb/1876 - 28/Mar/1964)
 - **[Helen Gilchrist](people/@52889150@-helen-gilchrist-b1836-d.md)** (about 1836 - )
 - **[Isabella Gilchrist](people/@25303611@-isabella-mackay-b1936-1-1-d2019-12-19.md)** (1/Jan/1936 - 19/Dec/2019)
 - **[Isobel Gilchrist](people/@25303611@-isabella-mackay-b1936-1-1-d2019-12-19.md)** (1/Jan/1936 - 19/Dec/2019)
@@ -493,7 +493,7 @@ permalink: /indexes/by-all-names
 - **[Hanton](people/@54273056@-mary-houston-mcaughtrie-b1918-d.md)** (about 1918 - )
 - **[Hanton](people/@28471390@-mary-elizabeth-flood-b1921-d.md)** (about 1921 - )
 - **[James Hanton](people/@71830064@-james-hanton-b1880-d1922-4-20.md)** (about 1880 - 20/Apr/1922)
-- **[James Hanton](people/@30630538@-james-hanton-b1907-d1975.md)** (about 1907 - 1975)
+- **[James Hanton](people/@30630538@-james-hanton-b1906-7-20-d1975-6-9.md)** (20/Jul/1906 - 9/Jun/1975)
 - **[Jane Hanton](people/@71906070@-jane-johnston-b1859-d1922.md)** (about 1859 - before 1922)
 - **[Jane Hanton](people/@65592941@-jane-hanton-b1908-d1930-9-3.md)** (about 1908 - 3/Sep/1930)
 - **[Janet Hanton](people/@47324688@-janet-mckechnie-b1879-d1949-6-29.md)** (about 1879 - 29/Jun/1949)
@@ -621,7 +621,9 @@ permalink: /indexes/by-all-names
 
 ## Kirkland
 
-- **[Margaret Kirkland](people/@48501002@-margaret-kirkland-b-d.md)**
+- **[Kirkland](people/@61235622@-margaret-stewart-b-d.md)**
+- **[Margaret Kirkland](people/@48501002@-margaret-kirkland-b1830-d.md)** (about 1830 - )
+- **[Matthew Kirkland](people/@49284576@-matthew-kirkland-b-d.md)**
 
 ## LaFavre
 
@@ -946,7 +948,7 @@ permalink: /indexes/by-all-names
 ## McKay
 
 - **[Helen McKay](people/@62432280@-helen-morrison-b1900-1-5-d1984-12-28.md)** (5/Jan/1900 - 28/Dec/1984)
-- **[John McKay](people/@25989156@-john-mckay-b-d1855.md)** ( - before 1855)
+- **[John McKay](people/@25989156@-john-mckay-b-d1851.md)** ( - before 1851)
 - **[Margaret McKay](people/@76218830@-margaret-mckay-b1842-d.md)** (about 1842 - )
 - **[McKay](people/@24534213@-susan-allford-b1807-d.md)** (about 1807 - )
 - **[Susan McKay](people/@29671874@-susan-mckay-b1833-4-d1886.md)** (Apr/1833 - before 1886)
@@ -1422,9 +1424,11 @@ permalink: /indexes/by-all-names
 
 ## Sloan
 
-- **[James Sloan](people/@16524688@-james-sloan-b-d1901.md)** ( - before 1901)
-- **[Margaret Sloan](people/@48501002@-margaret-kirkland-b-d.md)**
-- **[Mary Bowie Sloan](people/@59122260@-mary-bowie-sloan-b1879-2-d.md)** (about Feb/1879 - )
+- **[Agnes Sloan](people/@74663064@-agnes-sloan-b1872-d.md)** (about 1872 - )
+- **[James Sloan](people/@16524688@-james-sloan-b1826-d1901.md)** (about 1826 - before 1901)
+- **[James Sloan](people/@11788031@-james-sloan-b1869-2-8-d.md)** (8/Feb/1869 - )
+- **[Margaret Sloan](people/@48501002@-margaret-kirkland-b1830-d.md)** (about 1830 - )
+- **[Mary Bowie Sloan](people/@59122260@-mary-bowie-sloan-b1876-2-10-d1964-3-28.md)** (10/Feb/1876 - 28/Mar/1964)
 
 ## Smith
 
@@ -1482,6 +1486,7 @@ permalink: /indexes/by-all-names
 
 ## Stewart
 
+- **[Margaret Stewart](people/@61235622@-margaret-stewart-b-d.md)**
 - **[Roxannah Stewart](people/@56480720@-roxannah-stewart-b-d.md)**
 
 ## Stobie

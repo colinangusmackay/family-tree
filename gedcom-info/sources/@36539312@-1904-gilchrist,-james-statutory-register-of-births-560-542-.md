@@ -52,4 +52,4 @@ Source Last Updated | 12/May/2025 22:10:08
   * [David Gilchrist](../people/@16272572@-david-gilchrist-b1901-11-d.md) (about Nov/1901 - )
   * [James Gilchrist](../people/@43287262@-james-gilchrist-b1904-9-9-d1998.md) (9/Sep/1904 - 1998)
 * Sloan
-  * [Mary Bowie Sloan](../people/@59122260@-mary-bowie-sloan-b1879-2-d.md) (about Feb/1879 - )
+  * [Mary Bowie Sloan](../people/@59122260@-mary-bowie-sloan-b1876-2-10-d1964-3-28.md) (10/Feb/1876 - 28/Mar/1964)

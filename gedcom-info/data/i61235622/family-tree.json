@@ -1,0 +1,47 @@
+﻿{
+  "Subject": {
+    "Id": "i61235622",
+    "Name": "Margaret Stewart",
+    "Gender": "Female",
+    "DateOfBirth": "",
+    "DateOfDeath": ""
+  },
+  "Parents": [],
+  "Siblings": [
+    {
+      "Id": "i61235622",
+      "Name": "Margaret Stewart",
+      "Gender": "Female",
+      "DateOfBirth": "",
+      "DateOfDeath": "",
+      "RelationToSubject": "self",
+      "ParentGroupIds": []
+    }
+  ],
+  "Spouses": [
+    {
+      "Id": "i49284576",
+      "Name": "Matthew Kirkland",
+      "Gender": "Male",
+      "DateOfBirth": "",
+      "DateOfDeath": "",
+      "RelationToSubject": "partner",
+      "DateOfMarriage": "",
+      "DateOfDivorce": ""
+    }
+  ],
+  "Children": [
+    {
+      "Id": "i48501002",
+      "Name": "Margaret Kirkland",
+      "Gender": "Female",
+      "DateOfBirth": "about 1830",
+      "DateOfDeath": "",
+      "RelationToSubject": "daughter",
+      "ParentIds": [
+        "i49284576",
+        "i61235622"
+      ]
+    }
+  ]
+}

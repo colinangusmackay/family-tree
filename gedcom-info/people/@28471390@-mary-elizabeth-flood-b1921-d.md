@@ -16,7 +16,8 @@ permalink: /people/i28471390
 
 * Father: [James Flood](./@27080584@-james-flood-b-d.md)
 * Mother: [Mary Boyle](./@8311886@-mary-boyle-b-d.md)
-* Husband: [James Hanton](./@30630538@-james-hanton-b1907-d1975.md) (about 1907 - 1975)
+* Husband: [James Hanton](./@30630538@-james-hanton-b1906-7-20-d1975-6-9.md) (20/Jul/1906 - 9/Jun/1975)
+* Daughter: X
 * Daughter: X
 
 ## Timeline
@@ -24,9 +25,10 @@ permalink: /people/i28471390
 Date | Item | Description | Sources | Notes
 ---|---|---|---|---
 about 1921 | Born | Born to [James Flood](./@27080584@-james-flood-b-d.md) and [Mary Boyle](./@8311886@-mary-boyle-b-d.md). | [1](#1) | 
-29/Dec/1933 | Marriage | Married to [James Hanton](./@30630538@-james-hanton-b1907-d1975.md) at St Mirin's Chapel, Paisley, Scotland | [1](#1) | 
-11/Mar/1943 | Birth of daughter | X born to [James Hanton](./@30630538@-james-hanton-b1907-d1975.md) and [Mary Elizabeth Flood](./@28471390@-mary-elizabeth-flood-b1921-d.md) in Paisley, Renfrewshire, Scotland. | [2](#2) | 
-1975 | Death of partner | [James Hanton](./@30630538@-james-hanton-b1907-d1975.md) died in Paisley, Renfrewshire, Scotland. | [3](#3) | 
+29/Dec/1933 | Marriage | Married to [James Hanton](./@30630538@-james-hanton-b1906-7-20-d1975-6-9.md) at St Mirin's Chapel, Paisley, Scotland | [1](#1) | 
+1935 | Birth of daughter | X born to [James Hanton](./@30630538@-james-hanton-b1906-7-20-d1975-6-9.md) and [Mary Elizabeth Flood](./@28471390@-mary-elizabeth-flood-b1921-d.md) in Paisley, Renfrewshire, Scotland. | [2](#2) | 
+11/Mar/1943 | Birth of daughter | X born to [James Hanton](./@30630538@-james-hanton-b1906-7-20-d1975-6-9.md) and [Mary Elizabeth Flood](./@28471390@-mary-elizabeth-flood-b1921-d.md) in Paisley, Renfrewshire, Scotland. | [3](#3) | 
+9/Jun/1975 | Death of partner | [James Hanton](./@30630538@-james-hanton-b1906-7-20-d1975-6-9.md) died in Paisley, Renfrewshire, Scotland. | [4](#4) | 
 
 ## Known Residences
 
@@ -53,6 +55,15 @@ Date | Occupation | Sources & Notes
 
 ### 2
 
+**1935 X, X X (Index to the Statutory Register of Births)**
+
+* [Full text and notes](../sources/@29239872@-1935-hanton,-mary-patricia-index-to-the-statutory-register-of-births-.md)
+* Responsible Agency: National Records of Scotland
+* References: 
+  * 1935 B 573/1 358
+
+### 3
+
 **1943 X, X X (Statutory Register of Births 573/1 368)**
 
 * [Full text and notes](../sources/@4609252@-1943-hanton,-margaret-coyle-statutory-register-of-births-573-1-368-.md)
@@ -60,11 +71,11 @@ Date | Occupation | Sources & Notes
 * References: 
   * 1943 B 573/ 1/ 368
 
-### 3
+### 4
 
-**1975 HANTON, JAMES (Index to the Statutory Register of Deaths 646/ 623)**
+**1975 X, JAMES (Statutory Register of Deaths 646/ 623)**
 
-* [Full text and notes](../sources/@61711087@-1975-hanton,-james-index-to-the-statutory-register-of-deaths-646-623-.md)
+* [Full text and notes](../sources/@61711087@-1975-hanton,-james-statutory-register-of-deaths-646-623-.md)
 * Responsible Agency: National Records of Scotland
 * References: 
   * 1975 D 646/ 623

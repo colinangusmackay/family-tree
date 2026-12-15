@@ -220,7 +220,8 @@ permalink: /indexes/by-death-location
 - **[Irvine, John](people/@43682238@-john-irvine-b-d.md)**
 - **[Johnson, Ann](people/@85807260@-ann-johnson-b-d.md)**
 - **[Johnston, Jane](people/@71906070@-jane-johnston-b1859-d1922.md)** (about 1859 - before 1922)
-- **[Kirkland, Margaret](people/@48501002@-margaret-kirkland-b-d.md)**
+- **[Kirkland, Margaret](people/@48501002@-margaret-kirkland-b1830-d.md)** (about 1830 - )
+- **[Kirkland, Matthew](people/@49284576@-matthew-kirkland-b-d.md)**
 - **[LaFavre, Stasia](people/@16839684@-stasia-lafavre-b-d2018.md)** ( - before 2018)
 - **[Lawrence, Margaret Kinnomond](people/@71043319@-margaret-kinnomond-lawrence-b1906-d.md)** (1906 - )
 - **[Lawrence, William](people/@1090404@-william-lawrence-b-d.md)**
@@ -344,7 +345,7 @@ permalink: /indexes/by-death-location
 - **[McIver, Roderick](people/@54470962@-roderick-mciver-b1867-d.md)** (1867 - )
 - **[McIver, Roderick McKenzie](people/@90830540@-roderick-mckenzie-mciver-b1910-10-22-d1999.md)** (22/Oct/1910 - 1999)
 - **[McIver, Rodrick](people/@53638178@-rodrick-mciver-b-d.md)**
-- **[McKay, John](people/@25989156@-john-mckay-b-d1855.md)** ( - before 1855)
+- **[McKay, John](people/@25989156@-john-mckay-b-d1851.md)** ( - before 1851)
 - **[McKay, Margaret](people/@76218830@-margaret-mckay-b1842-d.md)** (about 1842 - )
 - **[McKay, Susan](people/@29671874@-susan-mckay-b1833-4-d1886.md)** (Apr/1833 - before 1886)
 - **[McKechnie, William](people/@95027126@-william-mckechnie-b-d.md)**
@@ -535,8 +536,9 @@ permalink: /indexes/by-death-location
 - **[Seaton, Margaret Dickson](people/@45571672@-margaret-dickson-seaton-b1856-d.md)** (about 1856 - )
 - **[Seaton, William](people/@58232144@-william-seaton-b1824-d1891.md)** (about 1824 - after 1891)
 - **[Sherwood, Clara](people/@79435398@-clara-sherwood-b-d.md)**
-- **[Sloan, James](people/@16524688@-james-sloan-b-d1901.md)** ( - before 1901)
-- **[Sloan, Mary Bowie](people/@59122260@-mary-bowie-sloan-b1879-2-d.md)** (about Feb/1879 - )
+- **[Sloan, Agnes](people/@74663064@-agnes-sloan-b1872-d.md)** (about 1872 - )
+- **[Sloan, James](people/@16524688@-james-sloan-b1826-d1901.md)** (about 1826 - before 1901)
+- **[Sloan, James](people/@11788031@-james-sloan-b1869-2-8-d.md)** (8/Feb/1869 - )
 - **[Smith, Alice](people/@77089636@-alice-smith-b-d.md)**
 - **[Smith, Alice](people/@30782592@-alice-smith-b1890-d.md)** (about 1890 - )
 - **[Smith, Andrew](people/@79740305@-andrew-smith-b1868-d.md)** (about 1868 - )
@@ -558,6 +560,7 @@ permalink: /indexes/by-death-location
 - **[Steedman, Richard Trotter](people/@65047040@-richard-trotter-steedman-b1948-d2022-6-23.md)** (1948 - 23/Jun/2022)
 - **[Steel, Janet](people/@22623536@-janet-steel-b1840-d.md)** (about 1840 - )
 - **[Steel, Mungo](people/@34546752@-mungo-steel-b-d1866.md)** ( - before 1866)
+- **[Stewart, Margaret](people/@61235622@-margaret-stewart-b-d.md)**
 - **[Stewart, Roxannah](people/@56480720@-roxannah-stewart-b-d.md)**
 - **[Stobie, Robina](people/@73873122@-robina-stobie-b-d.md)**
 - **[Sunderland, Thomas](people/@33156539@-thomas-sunderland-b1864-d.md)** (about 1864 - )
@@ -737,6 +740,7 @@ permalink: /indexes/by-death-location
 - **[Mackay, William Alexander](people/@9383584@-william-alexander-mackay-b1900-2-24-d1982-9-24.md)** (24/Feb/1900 - 24/Sep/1982)
 - **[McKenzie, Roderick](people/@76793596@-roderick-mckenzie-b1851-d1929-1-23.md)** (about 1851 - 23/Jan/1929)
 - **[Paterson, Isabella](people/@24882788@-isabella-paterson-b1850-d1923-2-27.md)** (1850 - 27/Feb/1923)
+- **[Sloan, Mary Bowie](people/@59122260@-mary-bowie-sloan-b1876-2-10-d1964-3-28.md)** (10/Feb/1876 - 28/Mar/1964)
 
 ### Highland
 
@@ -778,7 +782,7 @@ permalink: /indexes/by-death-location
 
 - **[Hanton, Andrew Irvine](people/@53392578@-andrew-irvine-hanton-b1913-5-19-d1963-8-9.md)** (19/May/1913 - 9/Aug/1963)
 - **[Hanton, James](people/@71830064@-james-hanton-b1880-d1922-4-20.md)** (about 1880 - 20/Apr/1922)
-- **[Hanton, James](people/@30630538@-james-hanton-b1907-d1975.md)** (about 1907 - 1975)
+- **[Hanton, James](people/@30630538@-james-hanton-b1906-7-20-d1975-6-9.md)** (20/Jul/1906 - 9/Jun/1975)
 - **[Hanton, John](people/@30651959@-john-hanton-b1921-1-2-d2009.md)** (2/Jan/1921 - 2009)
 - **[Hanton, Marion](people/@27083581@-marion-hanton-b1916-d2014.md)** (about 1916 - 2014)
 - **[Hanton, Mary](people/@24857040@-mary-hanton-b1902-d1989.md)** (about 1902 - 1989)

@@ -3,9 +3,18 @@
   "Name": "James Hanton",
   "Gender": "Male",
   "Relationship": "Self",
-  "DateOfBirth": "about 1907",
-  "DateOfDeath": "1975",
+  "DateOfBirth": "20/Jul/1906",
+  "DateOfDeath": "9/Jun/1975",
   "Children": [
+    {
+      "Id": "i72331524",
+      "Name": "X",
+      "Gender": "Female",
+      "Relationship": "daughter",
+      "DateOfBirth": "1935",
+      "DateOfDeath": "",
+      "Children": []
+    },
     {
       "Id": "i38568338",
       "Name": "X",

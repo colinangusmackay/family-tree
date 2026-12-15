@@ -56,7 +56,7 @@ Source Last Updated | 10/Apr/2024 23:11:45
 
 * Hanton
   * [Andrew Irvine Hanton](../people/@53392578@-andrew-irvine-hanton-b1913-5-19-d1963-8-9.md) (19/May/1913 - 9/Aug/1963)
-  * [James Hanton](../people/@30630538@-james-hanton-b1907-d1975.md) (about 1907 - 1975)
+  * [James Hanton](../people/@30630538@-james-hanton-b1906-7-20-d1975-6-9.md) (20/Jul/1906 - 9/Jun/1975)
   * [Jessie Johnstone Hanton](../people/@56011610@-jessie-johnstone-hanton-b1911-2-23-d1981.md) (23/Feb/1911 - 1981)
   * [John Hanton](../people/@30651959@-john-hanton-b1921-1-2-d2009.md) (2/Jan/1921 - 2009)
   * [Johnina Hanton](../people/@68592798@-johnina-hanton-b1919-2-12-d2000.md) (12/Feb/1919 - 2000)

@@ -16,7 +16,7 @@ permalink: /people/i61092708
 * Sister: [Elisabeth Irvine Gilchrist](./@3615140@-elisabeth-irvine-gilchrist-b1868-d1874-9-9.md) (about 1868 - 9/Sep/1874)
 * Sister: [Jane Gilchrist](./@37120552@-jane-gilchrist-b1871-d.md) (about 1871 - )
 * Sister: [Elizabeth Gilchrist](./@14432964@-elizabeth-gilchrist-b1876-d.md) (about 1876 - )
-* Wife: [Mary Bowie Sloan](./@59122260@-mary-bowie-sloan-b1879-2-d.md) (about Feb/1879 - )
+* Wife: [Mary Bowie Sloan](./@59122260@-mary-bowie-sloan-b1876-2-10-d1964-3-28.md) (10/Feb/1876 - 28/Mar/1964)
 * Son: [David Gilchrist](./@16272572@-david-gilchrist-b1901-11-d.md) (about Nov/1901 - )
 * Son: [James Gilchrist](./@43287262@-james-gilchrist-b1904-9-9-d1998.md) (9/Sep/1904 - 1998)
 
@@ -28,12 +28,13 @@ Date | Item | Description | Sources | Notes
 3/Apr/1881 | Census | Census | [5](#5) | 
 5/Apr/1891 | Census | Census | [6](#6) | 
 31/Mar/1901 | Census | Census | [7](#7) | 
-16/Aug/1901 | Marriage | Married to [Mary Bowie Sloan](./@59122260@-mary-bowie-sloan-b1879-2-d.md) in Maryhill, Glasgow, Scotland | [2](#2), [8](#8) | 
-about Nov/1901 | Birth of son | [David Gilchrist](./@16272572@-david-gilchrist-b1901-11-d.md) born to [Alexander Gilchrist](./@61092708@-alexander-gilchrist-b1877-9-30-d.md) and [Mary Bowie Sloan](./@59122260@-mary-bowie-sloan-b1879-2-d.md) in Maryhill, Glasgow, Scotland. | [3](#3), [4](#4) | 
-9/Sep/1904 | Birth of son | [James Gilchrist](./@43287262@-james-gilchrist-b1904-9-9-d1998.md) born to [Alexander Gilchrist](./@61092708@-alexander-gilchrist-b1877-9-30-d.md) and [Mary Bowie Sloan](./@59122260@-mary-bowie-sloan-b1879-2-d.md) in Glasgow, Scotland, . | [8](#8), [9](#9) | 
+16/Aug/1901 | Marriage | Married to [Mary Bowie Sloan](./@59122260@-mary-bowie-sloan-b1876-2-10-d1964-3-28.md) in Maryhill, Glasgow, Scotland | [2](#2), [8](#8) | 
+about Nov/1901 | Birth of son | [David Gilchrist](./@16272572@-david-gilchrist-b1901-11-d.md) born to [Alexander Gilchrist](./@61092708@-alexander-gilchrist-b1877-9-30-d.md) and [Mary Bowie Sloan](./@59122260@-mary-bowie-sloan-b1876-2-10-d1964-3-28.md) in Maryhill, Glasgow, Scotland. | [3](#3), [4](#4) | 
+9/Sep/1904 | Birth of son | [James Gilchrist](./@43287262@-james-gilchrist-b1904-9-9-d1998.md) born to [Alexander Gilchrist](./@61092708@-alexander-gilchrist-b1877-9-30-d.md) and [Mary Bowie Sloan](./@59122260@-mary-bowie-sloan-b1876-2-10-d1964-3-28.md) in Glasgow, Scotland, . | [8](#8), [9](#9) | 
 2/Apr/1911 | Census | Census | [3](#3) | 
 19/Jun/1921 | Census | Census | [4](#4) | 
-1998 | Death of son | [James Gilchrist](./@43287262@-james-gilchrist-b1904-9-9-d1998.md) died in Glasgow, Scotland. | [10](#10) | 
+28/Mar/1964 | Death of partner | [Mary Bowie Sloan](./@59122260@-mary-bowie-sloan-b1876-2-10-d1964-3-28.md) died in Glasgow, Scotland. | [10](#10) | 
+1998 | Death of son | [James Gilchrist](./@43287262@-james-gilchrist-b1904-9-9-d1998.md) died in Glasgow, Scotland. | [11](#11) | 
 
 ## Known Residences
 
@@ -56,6 +57,7 @@ Aug/1901 | Butcher's Assistant | [2](#2)
 1911 | Carter | [3](#3)
 1921 | Carter in Glasgow, Scotland | [4](#4)
 1933 | Carter | [9](#9)
+1964 | Carter | [10](#10)
 
 ## Footnotes
 
@@ -141,6 +143,16 @@ Aug/1901 | Butcher's Assistant | [2](#2)
   * 1933 M 644/ 12 289
 
 ### 10
+
+**1964 GILCHRIST, MARY (Statutory Register of Deaths 645/7 289)**
+
+* [Full text and notes](../sources/@38377614@-1964-gilchrist,-mary-statutory-register-of-deaths-645-7-289-.md)
+* Date: 28/Mar/1964
+* Responsible Agency: National Records of Scotland
+* References: 
+  * 1864 D 645/7 289
+
+### 11
 
 **1998 GILCHRIST, JAMES (Statutory Register of Deaths Index 602/ 78)**
 

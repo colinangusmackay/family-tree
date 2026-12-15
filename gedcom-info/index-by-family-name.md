@@ -379,7 +379,7 @@ permalink: /indexes/by-family-name
 
 - **[Andrew Irvine Hanton](people/@53392578@-andrew-irvine-hanton-b1913-5-19-d1963-8-9.md)** (19/May/1913 - 9/Aug/1963)
 - **[James Hanton](people/@71830064@-james-hanton-b1880-d1922-4-20.md)** (about 1880 - 20/Apr/1922)
-- **[James Hanton](people/@30630538@-james-hanton-b1907-d1975.md)** (about 1907 - 1975)
+- **[James Hanton](people/@30630538@-james-hanton-b1906-7-20-d1975-6-9.md)** (20/Jul/1906 - 9/Jun/1975)
 - **[Jane Hanton](people/@65592941@-jane-hanton-b1908-d1930-9-3.md)** (about 1908 - 3/Sep/1930)
 - **[Jessie Johnstone Hanton](people/@56011610@-jessie-johnstone-hanton-b1911-2-23-d1981.md)** (23/Feb/1911 - 1981)
 - **[John Hanton](people/@30651959@-john-hanton-b1921-1-2-d2009.md)** (2/Jan/1921 - 2009)
@@ -476,7 +476,8 @@ permalink: /indexes/by-family-name
 
 ## Kirkland
 
-- **[Margaret Kirkland](people/@48501002@-margaret-kirkland-b-d.md)**
+- **[Margaret Kirkland](people/@48501002@-margaret-kirkland-b1830-d.md)** (about 1830 - )
+- **[Matthew Kirkland](people/@49284576@-matthew-kirkland-b-d.md)**
 
 ## LaFavre
 
@@ -709,7 +710,7 @@ permalink: /indexes/by-family-name
 
 ## McKay
 
-- **[John McKay](people/@25989156@-john-mckay-b-d1855.md)** ( - before 1855)
+- **[John McKay](people/@25989156@-john-mckay-b-d1851.md)** ( - before 1851)
 - **[Margaret McKay](people/@76218830@-margaret-mckay-b1842-d.md)** (about 1842 - )
 - **[Susan McKay](people/@29671874@-susan-mckay-b1833-4-d1886.md)** (Apr/1833 - before 1886)
 
@@ -1074,8 +1075,10 @@ permalink: /indexes/by-family-name
 
 ## Sloan
 
-- **[James Sloan](people/@16524688@-james-sloan-b-d1901.md)** ( - before 1901)
-- **[Mary Bowie Sloan](people/@59122260@-mary-bowie-sloan-b1879-2-d.md)** (about Feb/1879 - )
+- **[Agnes Sloan](people/@74663064@-agnes-sloan-b1872-d.md)** (about 1872 - )
+- **[James Sloan](people/@16524688@-james-sloan-b1826-d1901.md)** (about 1826 - before 1901)
+- **[James Sloan](people/@11788031@-james-sloan-b1869-2-8-d.md)** (8/Feb/1869 - )
+- **[Mary Bowie Sloan](people/@59122260@-mary-bowie-sloan-b1876-2-10-d1964-3-28.md)** (10/Feb/1876 - 28/Mar/1964)
 
 ## Smith
 
@@ -1118,6 +1121,7 @@ permalink: /indexes/by-family-name
 
 ## Stewart
 
+- **[Margaret Stewart](people/@61235622@-margaret-stewart-b-d.md)**
 - **[Roxannah Stewart](people/@56480720@-roxannah-stewart-b-d.md)**
 
 ## Stobie

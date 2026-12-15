@@ -26,6 +26,7 @@ about 1882 | Birth of daughter | [Bridget O'Malley](./@26923306@-bridget-o'malle
 before 1889 | Death of father | [John O'Malley](./@50797152@-john-o'malley-b-d1889.md) died. | [2](#2) | 
 22/Apr/1889 | Marriage | Married to [Catherine McBride](./@24941331@-catherine-mcbride-b1865-d.md) in Glasgow, Scotland | [2](#2), [3](#3) | 
 4/Jan/1890 | Birth of son | [Edward O'Malley](./@76741424@-edward-o'malley-b1890-1-4-d.md) born to [Michael O'Malley](./@34933754@-michael-o'malley-b1851-d.md) and [Catherine McBride](./@24941331@-catherine-mcbride-b1865-d.md) in Glasgow, Scotland. | [3](#3), [4](#4) | 
+5/Apr/1891 | Census | Census | [1](#1) | 
 
 ## Known Residences
 
